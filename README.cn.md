@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/%E6%AD%A3%E5%BC%8F%E7%A8%B3%E5%AE%9A%E7%89%88-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="稳定版 v4.0.5.2-B.0.1"></a>
-  <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E9%A2%84%E8%A7%88%E7%89%88-v4.1--B.0.3_%E8%87%AA%E8%B5%B0%E6%A3%8B-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.1-B.0.3"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/%E6%AD%A3%E5%BC%8F%E7%A8%B3%E5%AE%9A%E7%89%88-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="稳定版 v4.0.5.2-B.0.1"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E9%A2%84%E8%A7%88%E7%89%88-v4.1--B.0.3_%E8%87%AA%E8%B5%B0%E6%A3%8B-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.1-B.0.3"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA%E5%8E%86%E5%8F%B2-CHANGELOG-0969da?style=flat-square" alt="构建历史 CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
   <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/%E6%9C%AC%E5%9C%B0%E5%AD%98%E6%A1%A3-100%25_%E6%97%A0%E6%8D%9F%E4%BF%9D%E7%95%99-2ea043?style=flat-square" alt="100% 保留存档"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <sub>🌐 <b>Switch Language / Đổi ngôn ngữ:</b> Click <b><a href="README.md">[EN] English</a></b> for English • Bấm <b><a href="README.vi.md">[VI] Bản Việt Hóa</a></b> để xem Tiếng Việt • 智能识别语言分享链接: <a href="https://heagon.github.io/pvz-fusion-english-android/">Smart Link</a></sub>
+  <sub>🌐 <b>Switch Language / Đổi ngôn ngữ:</b> Click <b><a href="README.md">[EN] English</a></b> for English • Bấm <b><a href="README.vi.md">[VI] Bản Việt Hóa</a></b> để xem Tiếng Việt • 智能识别语言分享链接: <a href="https://heagon.github.io/plants-vs-zombies-fusion-android/">Smart Link</a></sub>
 </p>
 
 <p align="center">
@@ -48,27 +48,27 @@
 ---
 
 ### 🟢 v4.0.5.2 (`B.0.1`) — 正式稳定版 *(全员推荐)*
-完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.0.5.2-B.0.1)** · 构建历史与回退存档：**[`CHANGELOG.md`](CHANGELOG.md)**
+完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · 构建历史与回退存档：**[`CHANGELOG.md`](CHANGELOG.md)**
 
 | 语言版本 | 文件大小 | 版本说明 | 直接下载 |
 | :--- | :---: | :--- | :---: |
-| **`[CN]` 中文原版 (Raw)** | `591.1 MB` | 完整保留原作者 **蓝飘飘fly** 的原版代码、贴图与平衡性数值，采用统一签名打包，支持与越/英版本自由互切不丢档 | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版 4.0.5.2 APK"></a> |
-| **`[VI]` Bản Việt Hóa (越化版)** | `599.6 MB` | 100% 完整越南语本地化（720 植物 / 235 僵尸 / 47 机制图鉴、48 张越化界面贴图、内置 `LiberationSans` 音调字体） | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载越化版 4.0.5.2 APK"></a> |
-| **`[EN]` English (英文版)** | `599.7 MB` | 100% 完整英文本地化（涵盖全部图鉴、关卡词条与 48 张英文界面贴图，针对手机端 uGUI 深度排版优化） | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载英文版 4.0.5.2 APK"></a> |
+| **`[CN]` 中文原版 (Raw)** | `591.1 MB` | 完整保留原作者 **蓝飘飘fly** 的原版代码、贴图与平衡性数值，采用统一签名打包，支持与越/英版本自由互切不丢档 | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版 4.0.5.2 APK"></a> |
+| **`[VI]` Bản Việt Hóa (越化版)** | `599.6 MB` | 100% 完整越南语本地化（720 植物 / 235 僵尸 / 47 机制图鉴、48 张越化界面贴图、内置 `LiberationSans` 音调字体） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载越化版 4.0.5.2 APK"></a> |
+| **`[EN]` English (英文版)** | `599.7 MB` | 100% 完整英文本地化（涵盖全部图鉴、关卡词条与 48 张英文界面贴图，针对手机端 uGUI 深度排版优化） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载英文版 4.0.5.2 APK"></a> |
 
 ---
 
 ### 🟡 v4.1 Preview (`B.0.3`) — 自走棋远征与新内容尝鲜版
-完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.1-half-translate-B.0.3)** · 构建历史与旧版：**[`CHANGELOG.md`](CHANGELOG.md)**
+完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3)** · 构建历史与旧版：**[`CHANGELOG.md`](CHANGELOG.md)**
 
 > [!NOTE]
 > **v4.1 翻译进度说明：** **`[CN] 中文原版`** 为蓝飘飘fly 4.1 完整原版；**`[VI] 越化版`** 已完成 4.1 全量文本与贴图的 **100% 本地化**（新增 3,837 条文本、48/48 张越化贴图及 Android 13 / Nubia 启动崩溃热修复）；**`[EN] 英文版`** 已完成 4.1 全部新增玩法界面（自走棋商店、刷新概率、全海克斯、向日葵养殖、神笔马良、编辑器帮助）的语境翻译，少量边缘图鉴条目仍在持续润色。
 
 | 语言版本 | 文件大小 | 版本说明 | 直接下载 |
 | :--- | :---: | :--- | :---: |
-| **`[CN]` 中文原版 (`B.0.3`)** | `620.2 MB` | 蓝飘飘fly 原版 4.1 中文包，统一项目官方签名，可直接覆盖旧版或随时切回中文体验 | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Chinese-Raw-B.0.3.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载中文原版 4.1 APK"></a> |
-| **`[VI]` Bản Việt Hóa (`B.0.3`)** | `629.0 MB` | 4.1 完整 100% 越化版（全 742 植物 / 238 僵尸 / 48 机制、176 条新旅行词条、自走棋/养成/神笔/射击全覆盖、48/48 贴图越化、修复 Android 13 崩溃） | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Vietnamese-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载越化版 4.1 APK"></a> |
-| **`[EN]` English (`B.0.3`)** | `628.8 MB` | 4.1 英文尝鲜版（新增 994 条自走棋/向日葵养殖/神笔马良语境翻译，48/48 英文界面贴图，安卓真机排版校验） | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-English-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载英文版 4.1 APK"></a> |
+| **`[CN]` 中文原版 (`B.0.3`)** | `620.2 MB` | 蓝飘飘fly 原版 4.1 中文包，统一项目官方签名，可直接覆盖旧版或随时切回中文体验 | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Chinese-Raw-B.0.3.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载中文原版 4.1 APK"></a> |
+| **`[VI]` Bản Việt Hóa (`B.0.3`)** | `629.0 MB` | 4.1 完整 100% 越化版（全 742 植物 / 238 僵尸 / 48 机制、176 条新旅行词条、自走棋/养成/神笔/射击全覆盖、48/48 贴图越化、修复 Android 13 崩溃） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Vietnamese-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载越化版 4.1 APK"></a> |
+| **`[EN]` English (`B.0.3`)** | `628.8 MB` | 4.1 英文尝鲜版（新增 994 条自走棋/向日葵养殖/神笔马良语境翻译，48/48 英文界面贴图，安卓真机排版校验） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-English-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载英文版 4.1 APK"></a> |
 
 ---
 
@@ -163,7 +163,7 @@
 | **多语言模组与核心工程**<br>(*PVZF-Translation*) | • **Mamoru-kun** — 英文主译者<br>• **NaKune** — 初代翻译模组作者<br>• **Climeron** — 代码逻辑支持与动态字体切换实现<br>• **Teyliu, Cassidy, JustNull, Dakosha** — 翻译模组程序开发与维护<br>• **TrevTV** — [MelonLoader-AudioTools](https://github.com/TrevTV/MelonLoader-AudioTools) 音频替换引擎<br>• **Rollerlhite** — [全新主菜单配乐](https://www.youtube.com/watch?v=aBj1MfvnHPE)<br>• **Cassidy** — 英文版 *PvZ: Fusion* 标志设计<br>• **Roaoming, Shel, flexyj, CarrotD1scord, Xabdi** — 本地化界面贴图重绘与局内配乐<br>• **Blooms / The Blooms Community** — PC 端多语言整合包制作与翻译协作支持 | [PVZF-Translation 仓库](https://github.com/Teyliu/PVZF-Translation) · [翻译模组源码](https://github.com/Teyliu/PVZFusionTranslation) · [Discord 社区](https://discord.gg/DPAC5ZVJ8T) · [在线英文图鉴](https://carroti4ch.itch.io/almanac)<br>开源许可：**[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** |
 | **英文翻译与校对团队** | • **核心翻译：** Mamoru-kun, Cassidy, Ungoodapple, JustTer, Invis19<br>• **文本校对与润色：** TheXL, QwwYQ, Bertie690, revo<br>• **往期贡献成员：** Dyna, Professor Cherry Zaitsev, Dimardan, IzzytehWolf, <code>&#124;&gt;.&lt;&#124;</code>, Diiax, Hetsuko, Metroidsans, Flow | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) |
 | **越南语本地化团队**<br>(`Bản Việt Hóa`) | • **Team CBD &amp; Team Bloom** — 越南 PvZ Fusion 玩家社区本地化组<br>• **PVZF-Translation 越语成员：** Shion, Cryda, JustNull<br>• **安卓 v4.0.5.2 &amp; v4.1 100% 完整越化补全：** Heagon（新增 3,837 条 4.1 文本、48/48 全量越化贴图及 `LiberationSans` 音调字库注入） | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) |
-| **安卓静态移植与自动化构建** | • **Heagon** — Unity 资源包与 IL2CPP 元数据静态注入管线、移动端 uGUI 排版调优、`unity_app_guid` 无损更新架构与统一 Release Keystore 签名维护<br>• **早期社区安卓移植致谢：** silvershadow ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)), Joseph Franci<br>• **开源构建工具链：** [UnityPy](https://github.com/K0lb3/UnityPy), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) | [GitHub 项目主页](https://github.com/Heagon/pvz-fusion-english-android) |
+| **安卓静态移植与自动化构建** | • **Heagon** — Unity 资源包与 IL2CPP 元数据静态注入管线、移动端 uGUI 排版调优、`unity_app_guid` 无损更新架构与统一 Release Keystore 签名维护<br>• **早期社区安卓移植致谢：** silvershadow ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)), Joseph Franci<br>• **开源构建工具链：** [UnityPy](https://github.com/K0lb3/UnityPy), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) | [GitHub 项目主页](https://github.com/Heagon/plants-vs-zombies-fusion-android) |
 
 ---
 

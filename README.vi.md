@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/B%E1%BA%A3n_%E1%BB%94n_%C4%90%E1%BB%8Bnh-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="Bản ổn định v4.0.5.2-B.0.1"></a>
-  <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.1--B.0.3_AutoChess_(Vi%E1%BB%87t_H%C3%B3a_100%25)-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.1-B.0.3 Việt Hóa 100%"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/B%E1%BA%A3n_%E1%BB%94n_%C4%90%E1%BB%8Bnh-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="Bản ổn định v4.0.5.2-B.0.1"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.1--B.0.3_AutoChess_(Vi%E1%BB%87t_H%C3%B3a_100%25)-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.1-B.0.3 Việt Hóa 100%"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/L%E1%BB%8Bch_S%E1%BB%AD_Build-CHANGELOG-0969da?style=flat-square" alt="Lịch sử bản build CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
   <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Save_Game-Gi%E1%BB%AF_Nguy%C3%AAn_100%25-2ea043?style=flat-square" alt="Giữ nguyên 100% Save"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <sub>🌐 <b>Switch Language / 切换语言:</b> Click <b><a href="README.md">[EN] English</a></b> for English • 点击 <b><a href="README.cn.md">[CN] 简体中文</a></b> 查看中文说明 • Link tự nhận diện ngôn ngữ: <a href="https://heagon.github.io/pvz-fusion-english-android/">Smart Link</a></sub>
+  <sub>🌐 <b>Switch Language / 切换语言:</b> Click <b><a href="README.md">[EN] English</a></b> for English • 点击 <b><a href="README.cn.md">[CN] 简体中文</a></b> 查看中文说明 • Link tự nhận diện ngôn ngữ: <a href="https://heagon.github.io/plants-vs-zombies-fusion-android/">Smart Link</a></sub>
 </p>
 
 <p align="center">
@@ -48,27 +48,27 @@
 ---
 
 ### 🟢 v4.0.5.2 (`B.0.1`) — Bản Chính Thức Ổn Định *(Khuyên dùng)*
-Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.0.5.2-B.0.1)** · Lịch sử bản build &amp; tải bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
+Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · Lịch sử bản build &amp; tải bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
 
 | Phiên bản ngôn ngữ | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
 | :--- | :---: | :--- | :---: |
-| **`[VI]` Bản Việt Hóa** | `599.6 MB` | Việt hóa hoàn chỉnh 100% (720 cây, 235 zombie, 47 cơ chế, 48 ảnh giao diện Việt hóa, font tiếng Việt có dấu sắc nét) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Bản Việt Hóa 4.0.5.2"></a> |
-| **`[EN]` English** | `599.7 MB` | Bản Tiếng Anh hoàn chỉnh (dịch trọn vẹn Sổ Tay & giao diện, đã căn chỉnh khung chữ chuẩn cho màn hình điện thoại) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Tiếng Anh 4.0.5.2"></a> |
-| **`[CN]` 中文原版 (Trung Gốc)** | `591.1 MB` | Bản tiếng Trung gốc nguyên bản của tác giả **蓝飘飘fly**, đóng gói cùng chữ ký để chuyển đổi qua lại không mất save | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Trung Gốc 4.0.5.2"></a> |
+| **`[VI]` Bản Việt Hóa** | `599.6 MB` | Việt hóa hoàn chỉnh 100% (720 cây, 235 zombie, 47 cơ chế, 48 ảnh giao diện Việt hóa, font tiếng Việt có dấu sắc nét) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Bản Việt Hóa 4.0.5.2"></a> |
+| **`[EN]` English** | `599.7 MB` | Bản Tiếng Anh hoàn chỉnh (dịch trọn vẹn Sổ Tay & giao diện, đã căn chỉnh khung chữ chuẩn cho màn hình điện thoại) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Tiếng Anh 4.0.5.2"></a> |
+| **`[CN]` 中文原版 (Trung Gốc)** | `591.1 MB` | Bản tiếng Trung gốc nguyên bản của tác giả **蓝飘飘fly**, đóng gói cùng chữ ký để chuyển đổi qua lại không mất save | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Trung Gốc 4.0.5.2"></a> |
 
 ---
 
 ### 🟡 v4.1 Preview (`B.0.3`) — Chế Độ AutoChess Mới *(Bản Việt Hóa Đã Đạt 100%)*
-Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.1-half-translate-B.0.3)** · Lịch sử bản build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
+Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3)** · Lịch sử bản build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
 
 > [!NOTE]
 > **Trạng thái bản v4.1:** Riêng **`[VI] Bản Việt Hóa v4.1`** đã được dịch và rà soát **hoàn chỉnh 100%** (+3.837 chuỗi tiếng Việt mới, trọn vẹn 742 cây / 238 zombie / 48 cơ chế Sổ Tay, 176 Bùa Thám Hiểm, đầy đủ AutoChess / Tycoon / Bút Thần / Bắn Súng, 0 chuỗi tiếng Anh/Trung thừa, 48/48 ảnh giao diện Việt hóa và đã vá lỗi crash Android 13/Nubia). Bản `[EN] English` hiện đã dịch xong toàn bộ giao diện chế độ mới và đang hoàn thiện nốt các mục Sổ Tay phụ.
 
 | Phiên bản ngôn ngữ | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
 | :--- | :---: | :--- | :---: |
-| **`[VI]` Bản Việt Hóa (`B.0.3`)** | `629.0 MB` | Việt hóa trọn vẹn 100% PvZ Fusion 4.1 (Sổ Tay 742 cây, AutoChess, Lõi Hex, Tycoon, Bút Thần, Bắn Súng, 48/48 texture Việt hóa, đã vá crash Android 13/Nubia) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Vietnamese-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK Bản Việt Hóa 4.1"></a> |
-| **`[EN]` English (`B.0.3`)** | `628.8 MB` | Bản Tiếng Anh 4.1 Preview (+994 chuỗi giao diện AutoChess/Tycoon/Bút Thần theo ngữ cảnh, 48/48 texture Tiếng Anh) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-English-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK Tiếng Anh 4.1"></a> |
-| **`[CN]` 中文原版 (`B.0.3`)** | `620.2 MB` | Bản tiếng Trung 4.1 gốc của **蓝飘飘fly**, ký chung chữ ký số để cài đè giữ nguyên save | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Chinese-Raw-B.0.3.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK Trung Gốc 4.1"></a> |
+| **`[VI]` Bản Việt Hóa (`B.0.3`)** | `629.0 MB` | Việt hóa trọn vẹn 100% PvZ Fusion 4.1 (Sổ Tay 742 cây, AutoChess, Lõi Hex, Tycoon, Bút Thần, Bắn Súng, 48/48 texture Việt hóa, đã vá crash Android 13/Nubia) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Vietnamese-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK Bản Việt Hóa 4.1"></a> |
+| **`[EN]` English (`B.0.3`)** | `628.8 MB` | Bản Tiếng Anh 4.1 Preview (+994 chuỗi giao diện AutoChess/Tycoon/Bút Thần theo ngữ cảnh, 48/48 texture Tiếng Anh) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-English-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK Tiếng Anh 4.1"></a> |
+| **`[CN]` 中文原版 (`B.0.3`)** | `620.2 MB` | Bản tiếng Trung 4.1 gốc của **蓝飘飘fly**, ký chung chữ ký số để cài đè giữ nguyên save | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Chinese-Raw-B.0.3.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK Trung Gốc 4.1"></a> |
 
 ---
 
@@ -161,7 +161,7 @@ Bộ cài đặt Android này được hoàn thiện dựa trên tâm huyết c�
 | **Bản Việt Hóa**<br>*(Cộng đồng Việt Nam)* | • **Team CBD &amp; Team Bloom** — Đội ngũ phát triển Bản Việt Hóa cộng đồng PvZ Fusion Việt Nam<br>• **Nhóm Việt Hóa trên PVZF-Translation:** Shion, Cryda, JustNull<br>• **Hoàn thiện Việt Hóa Android v4.0.5.2 &amp; v4.1 (100%):** Heagon (dịch bổ sung +3.837 chuỗi 4.1 mới, Việt hóa trọn bộ 48/48 ảnh giao diện &amp; tích hợp font tiếng Việt có dấu `LiberationSans`) | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) |
 | **Nền Tảng Đa Ngôn Ngữ &amp; Kỹ Thuật Mod**<br>(*PVZF-Translation*) | • **Mamoru-kun** — Biên dịch viên Tiếng Anh chính<br>• **NaKune** — Tác giả bản Mod dịch thuật đầu tiên<br>• **Climeron** — Hỗ trợ lập trình &amp; Hệ thống đổi font chữ<br>• **Teyliu, Cassidy, JustNull, Dakosha** — Lập trình &amp; duy trì Mod dịch thuật<br>• **TrevTV** — Hệ thống âm thanh [MelonLoader-AudioTools](https://github.com/TrevTV/MelonLoader-AudioTools)<br>• **Rollerlhite** — [Nhạc nền Menu chính mới](https://www.youtube.com/watch?v=aBj1MfvnHPE)<br>• **Cassidy** — Thiết kế Logo *PvZ: Fusion* Tiếng Anh<br>• **Roaoming, Shel, flexyj, CarrotD1scord, Xabdi** — Việt hóa/Chuyển ngữ Texture giao diện &amp; Nhạc trong trận<br>• **Blooms / The Blooms Community** — Đóng gói bản PC đa ngôn ngữ &amp; Hỗ trợ ý tưởng dịch thuật | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) · [Mã nguồn Mod DLL](https://github.com/Teyliu/PVZFusionTranslation) · [Discord](https://discord.gg/DPAC5ZVJ8T) · [Sổ Tay Online](https://carroti4ch.itch.io/almanac)<br>Giấy phép: **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** |
 | **Đội Ngũ Dịch &amp; Hiệu Đính Tiếng Anh** | • **Biên dịch:** Mamoru-kun, Cassidy, Ungoodapple, JustTer, Invis19<br>• **Hiệu đính:** TheXL, QwwYQ, Bertie690, revo<br>• **Cựu thành viên đóng góp:** Dyna, Professor Cherry Zaitsev, Dimardan, IzzytehWolf, <code>&#124;&gt;.&lt;&#124;</code>, Diiax, Hetsuko, Metroidsans, Flow | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) |
-| **Đóng Gói Android, Tối Ưu UI &amp; Tự Động Hóa** | • **Heagon** — Xây dựng quy trình đóng gói tĩnh Unity bundle &amp; biên dịch lại IL2CPP metadata, tối ưu khung chữ mobile, cơ chế `unity_app_guid` giữ save và ký đồng bộ Release Keystore<br>• **Ghi nhận các bản port Android cộng đồng tiền nhiệm:** silvershadow ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)), Joseph Franci<br>• **Công cụ mã nguồn mở sử dụng:** [UnityPy](https://github.com/K0lb3/UnityPy), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) | [Kho GitHub Dự Án](https://github.com/Heagon/pvz-fusion-english-android) |
+| **Đóng Gói Android, Tối Ưu UI &amp; Tự Động Hóa** | • **Heagon** — Xây dựng quy trình đóng gói tĩnh Unity bundle &amp; biên dịch lại IL2CPP metadata, tối ưu khung chữ mobile, cơ chế `unity_app_guid` giữ save và ký đồng bộ Release Keystore<br>• **Ghi nhận các bản port Android cộng đồng tiền nhiệm:** silvershadow ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)), Joseph Franci<br>• **Công cụ mã nguồn mở sử dụng:** [UnityPy](https://github.com/K0lb3/UnityPy), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) | [Kho GitHub Dự Án](https://github.com/Heagon/plants-vs-zombies-fusion-android) |
 
 ---
 

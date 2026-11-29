@@ -1,10 +1,14 @@
+# PvZ Fusion Android APK – English & Việt hóa
+
+Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietnamese (Việt hóa).
+
 <p align="center">
   <img src="assets/hero-en.svg" width="880" alt="Plants vs. Zombies: Fusion — Unofficial Android Multi-Language Suite">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/Stable-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="Latest Stable v4.0.5.2-B.0.1"></a>
-  <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/Preview-v4.1--B.0.3_AutoChess-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.1-B.0.3"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/Stable-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="Latest Stable v4.0.5.2-B.0.1"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/Preview-v4.1--B.0.3_AutoChess-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.1-B.0.3"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Build_History-CHANGELOG-0969da?style=flat-square" alt="Build History CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
   <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Save_Data-100%25_Preserved-2ea043?style=flat-square" alt="100% Save Preserved"></a>
@@ -18,7 +22,7 @@
 </p>
 
 <p align="center">
-  <sub>🌐 <b>Đổi ngôn ngữ trang / 切换页面语言:</b> Bấm <b><a href="README.vi.md">[VI] Bản Việt Hóa</a></b> để xem Tiếng Việt • 点击 <b><a href="README.cn.md">[CN] 简体中文</a></b> 查看中文说明 • Smart Share Link: <a href="https://heagon.github.io/pvz-fusion-english-android/">Auto-Language Link</a></sub>
+  <sub>🌐 <b>Đổi ngôn ngữ trang / 切换页面语言:</b> Bấm <b><a href="README.vi.md">[VI] Bản Việt Hóa</a></b> để xem Tiếng Việt • 点击 <b><a href="README.cn.md">[CN] 简体中文</a></b> 查看中文说明 • Smart Share Link: <a href="https://heagon.github.io/plants-vs-zombies-fusion-android/">Auto-Language Link</a></sub>
 </p>
 
 <p align="center">
@@ -48,27 +52,27 @@
 ---
 
 ### 🟢 v4.0.5.2 (`B.0.1`) — Latest Stable *(Recommended)*
-Full release notes & SHA-256 checksums: **[GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.0.5.2-B.0.1)** · Build history &amp; rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)**
+Full release notes & SHA-256 checksums: **[GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · Build history &amp; rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)**
 
 | Edition | Size | Summary | Direct Download |
 | :--- | :---: | :--- | :---: |
-| **`[EN]` English** | `599.7 MB` | Complete English localization (720 plants, 235 zombies, 47 mechanics, 48 UI textures, mobile uGUI layout verified) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download English APK"></a> |
-| **`[VI]` Bản Việt Hóa** | `599.6 MB` | Complete Vietnamese localization (100% accented `LiberationSans` font, full Almanac & 48 localized UI textures) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Vietnamese APK"></a> |
-| **`[CN]` 中文原版 (Raw)** | `591.1 MB` | Untouched original Chinese build by **蓝飘飘fly**, re-signed with the unified keystore for seamless switching | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Chinese Raw APK"></a> |
+| **`[EN]` English** | `599.7 MB` | Complete English localization (720 plants, 235 zombies, 47 mechanics, 48 UI textures, mobile uGUI layout verified) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download English APK"></a> |
+| **`[VI]` Bản Việt Hóa** | `599.6 MB` | Complete Vietnamese localization (100% accented `LiberationSans` font, full Almanac & 48 localized UI textures) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Vietnamese APK"></a> |
+| **`[CN]` 中文原版 (Raw)** | `591.1 MB` | Untouched original Chinese build by **蓝飘飘fly**, re-signed with the unified keystore for seamless switching | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Chinese Raw APK"></a> |
 
 ---
 
 ### 🟡 v4.1 Preview (`B.0.3`) — Odyssey: Evolved (AutoChess) &amp; New Content
-Full release notes & SHA-256 checksums: **[GitHub Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/pvz-fusion-english-android/releases/tag/v4.1-half-translate-B.0.3)** · Build history &amp; previous builds: **[`CHANGELOG.md`](CHANGELOG.md)**
+Full release notes & SHA-256 checksums: **[GitHub Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3)** · Build history &amp; previous builds: **[`CHANGELOG.md`](CHANGELOG.md)**
 
 > [!NOTE]
 > **v4.1 Preview Status:** The **`[EN] English`** build includes full contextual UI translations for all new v4.1 modes (*Odyssey: Evolved AutoChess*, *Intermission Shop*, *Hex Augments*, *Sunflower Breeding / Tycoon*, *Magic Brush*, and *Level Creator Help*) verified on Android, while minor edge Almanac strings continue to be refined. The **`[VI] Bản Việt Hóa`** build is **100% localized** and includes the Android 13 / Nubia `TalentNode` startup crash fix.
 
 | Edition | Size | Summary | Direct Download |
 | :--- | :---: | :--- | :---: |
-| **`[EN]` English (`B.0.3`)** | `628.8 MB` | Contextual v4.1 English UI (+994 new strings, AutoChess Shop/Hexes/Tycoon/Magic Brush, 48/48 UI textures) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-English-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download English 4.1 APK"></a> |
-| **`[VI]` Bản Việt Hóa (`B.0.3`)** | `629.0 MB` | 100% complete v4.1 Vietnamese build (742/742 plants, 238/238 zombies, 48/48 mechanics, 176 Travel Buffs, 48/48 VI textures, Android 13 crash fix) | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Vietnamese-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download Vietnamese 4.1 APK"></a> |
-| **`[CN]` 中文原版 (`B.0.3`)** | `620.2 MB` | Untouched v4.1 Chinese build by **蓝飘飘fly**, signed with the unified keystore for lossless switching | <a href="https://github.com/Heagon/pvz-fusion-english-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Chinese-Raw-B.0.3.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download Chinese 4.1 APK"></a> |
+| **`[EN]` English (`B.0.3`)** | `628.8 MB` | Contextual v4.1 English UI (+994 new strings, AutoChess Shop/Hexes/Tycoon/Magic Brush, 48/48 UI textures) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-English-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download English 4.1 APK"></a> |
+| **`[VI]` Bản Việt Hóa (`B.0.3`)** | `629.0 MB` | 100% complete v4.1 Vietnamese build (742/742 plants, 238/238 zombies, 48/48 mechanics, 176 Travel Buffs, 48/48 VI textures, Android 13 crash fix) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Vietnamese-HalfTranslate-B.0.3.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download Vietnamese 4.1 APK"></a> |
+| **`[CN]` 中文原版 (`B.0.3`)** | `620.2 MB` | Untouched v4.1 Chinese build by **蓝飘飘fly**, signed with the unified keystore for lossless switching | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.3/PvZ-Fusion-4.1-Chinese-Raw-B.0.3.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download Chinese 4.1 APK"></a> |
 
 ---
 
@@ -175,7 +179,7 @@ This Android suite stands on the creativity and dedication of the original devel
 | **Multi-Language Mod &amp; Core Engineering**<br>(*PVZF-Translation*) | • **Mamoru-kun** — Main English Translator<br>• **NaKune** — Original Translation Mod Creator<br>• **Climeron** — Code Support &amp; Font Changing Implementation<br>• **Teyliu, Cassidy, JustNull, Dakosha** — Mod Programming &amp; Maintenance<br>• **TrevTV** — [MelonLoader-AudioTools](https://github.com/TrevTV/MelonLoader-AudioTools) Audio Engine<br>• **Rollerlhite** — [Custom Main Menu Music](https://www.youtube.com/watch?v=aBj1MfvnHPE)<br>• **Cassidy** — English *PvZ: Fusion* Logo<br>• **Roaoming, Shel, flexyj, CarrotD1scord, Xabdi** — Custom/Translated UI Textures &amp; In-Game Music<br>• **Blooms / The Blooms Community** — Multi-Language PC Packaging &amp; Translation Support | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) · [Translator DLL](https://github.com/Teyliu/PVZFusionTranslation) · [Discord](https://discord.gg/DPAC5ZVJ8T) · [Online Almanac](https://carroti4ch.itch.io/almanac)<br>License: **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** |
 | **English Translation &amp; Proofreading Team** | • **Translators:** Mamoru-kun, Cassidy, Ungoodapple, JustTer, Invis19<br>• **Proofreading &amp; Correction:** TheXL, QwwYQ, Bertie690, revo<br>• **Past Contributors:** Dyna, Professor Cherry Zaitsev, Dimardan, IzzytehWolf, <code>&#124;&gt;.&lt;&#124;</code>, Diiax, Hetsuko, Metroidsans, Flow | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) |
 | **Vietnamese Localization**<br>(`Bản Việt Hóa`) | • **Team CBD &amp; Team Bloom** — PvZ Fusion Vietnam Community<br>• **PVZF-Translation VI Team:** Shion, Cryda, JustNull<br>• **v4.0.5.2 &amp; v4.1 Android Completion:** Heagon (+3,837 v4.1 strings, 48/48 VI textures &amp; `LiberationSans` accented font integration) | [PVZF-Translation](https://github.com/Teyliu/PVZF-Translation) |
-| **Android Porting, v4.1 Suite &amp; Automation** | • **Heagon** — Static Unity bundle &amp; IL2CPP metadata patching pipeline, mobile uGUI layout polish, `unity_app_guid` save-safe updates &amp; unified Release Keystore<br>• **Prior Community Android Porters:** silvershadow ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)), Joseph Franci<br>• **Open-Source Tooling:** [UnityPy](https://github.com/K0lb3/UnityPy), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) | [GitHub Repository](https://github.com/Heagon/pvz-fusion-english-android) |
+| **Android Porting, v4.1 Suite &amp; Automation** | • **Heagon** — Static Unity bundle &amp; IL2CPP metadata patching pipeline, mobile uGUI layout polish, `unity_app_guid` save-safe updates &amp; unified Release Keystore<br>• **Prior Community Android Porters:** silvershadow ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)), Joseph Franci<br>• **Open-Source Tooling:** [UnityPy](https://github.com/K0lb3/UnityPy), [fontTools](https://github.com/fonttools/fonttools), [Pillow](https://python-pillow.org/), [Liberation Fonts](https://github.com/liberationfonts/liberation-fonts), [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer) | [GitHub Repository](https://github.com/Heagon/plants-vs-zombies-fusion-android) |
 
 ---
 
