@@ -15,6 +15,30 @@
 
 ---
 
+<a id="original-sources"></a>
+## Nguồn chính chủ / Original sources / 原作者与来源
+
+- [蓝飘飘fly (LanPiaoPiaofly) · PvZ Fusion](https://space.bilibili.com/3546619314178489)
+- [Thông báo Fusion 4.1 của tác giả / Creator’s Fusion 4.1 announcement](https://www.bilibili.com/opus/1265408295867252759)
+- [Thông báo Fusion 4.0.5 của tác giả / Creator’s Fusion 4.0.5 announcement](https://www.bilibili.com/opus/1253888471987126338)
+- [Teyliu và cộng đồng dịch / Translation team and contributors](https://github.com/Teyliu/PVZF-Translation#credits)
+- [Điều khoản bản dịch / Upstream translation license notice](https://github.com/Teyliu/PVZF-Translation#license)
+- [Mã nguồn công cụ dịch / Translator mod source](https://github.com/Teyliu/PVZFusionTranslation)
+- [Plants vs. Zombies · EA / PopCap](https://www.ea.com/games/plants-vs-zombies)
+- [Heagon · bản dịch và đóng gói Android / Android localization and packaging](https://github.com/Heagon)
+
+**Phạm vi CC BY-NC 4.0 / CC BY-NC 4.0 scope.** PVZF-Translation công bố giấy phép này cho các tệp bản dịch của họ. Heagon điều chỉnh bản dịch và bố cục cho Android. The upstream notice covers its translation files. Heagon adapted translations and layouts for Android. Each other component, including the game, art, music and fonts, has its own rights and terms. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+
+### Quyền sử dụng / Rights and permissions / 权利与许可
+
+Đây là bản Việt hóa và Anh hóa Android do cộng đồng thực hiện. Quyền đối với thương hiệu, tài nguyên trò chơi, nội dung do nhóm làm game bổ sung và các thành phần bên thứ ba thuộc các chủ thể tương ứng. Dẫn nguồn và phát hành miễn phí không thay thế quyền phân phối lại tệp APK hoặc tài nguyên. Nếu cần đính chính ghi công hoặc báo vấn đề về quyền, vui lòng [liên hệ qua GitHub Issues](https://github.com/Heagon/plants-vs-zombies-fusion-android/issues).
+
+This is an unofficial Android fan localization. Game assets, trademarks and third-party materials remain with their respective rights holders. Attribution and free distribution do not grant a redistribution license. Review the upstream permissions and the [EA policy for Plants vs. Zombies mods](https://help.ea.com/en/articles/plants-vs-zombies/mod-policy/) before redistributing game files.
+
+本项目是非官方 Android 本地化。商标、游戏素材及第三方内容的权利归各自权利人。署名和免费发布并不等于获得再分发许可。
+
+---
+
 <a id="vi-bản-việt-hóa"></a>
 ## [VI] Bản Việt Hóa — Vinh Danh &amp; Nguồn Gốc Tài Nguyên
 
@@ -23,7 +47,7 @@ Bộ cài đặt đa ngôn ngữ **Plants vs. Zombies: Fusion (Android)** đư�
 ### 1. Đội Ngũ Phát Triển Trò Chơi Gốc (*Plants vs. Zombies: Fusion* / 植物大战僵尸融合版)
 - **Tác giả, Nhà sản xuất, Thiết kế game, Lập trình chính, Hoạt ảnh &amp; Đạo diễn hình ảnh:** **LanPiaoPiaofly (蓝飘飘fly)**
   - Kênh Bilibili chính thức: https://space.bilibili.com/3546619314178489
-- **Đồng thiết kế, Họa sĩ chính &amp; Hoạt ảnh:** **Gfishtus / JiYuTuSi (机鱼吐司 / 机鱼)**
+- **Hoạt ảnh (theo danh sách ghi công upstream):** **Gfishtus / JiYuTuSi (机鱼吐司 / 机鱼)**
 - **Hỗ trợ Hoạt ảnh &amp; Mỹ thuật:** **LanDie (蓝蝶)**
 - **Sản xuất &amp; Dựng video:** **MengLuo (梦珞)**
 - **Lời cảm ơn đặc biệt từ đội ngũ sản xuất gốc:**
@@ -37,7 +61,7 @@ Bộ cài đặt đa ngôn ngữ **Plants vs. Zombies: Fusion (Android)** đư�
 ### 3. Dự Án Đa Ngôn Ngữ &amp; Bản Dịch Tiếng Anh (*PVZF-Translation*)
 - **Kho lưu trữ bản dịch chính thức:** https://github.com/Teyliu/PVZF-Translation
 - **Mã nguồn Mod dịch thuật (`PvZ_Fusion_Translator.dll`):** https://github.com/Teyliu/PVZFusionTranslation
-- **Cộng đồng Discord chính thức:** https://discord.gg/DPAC5ZVJ8T
+- **Discord của nhóm dịch:** https://discord.gg/DPAC5ZVJ8T
 - **Sổ Tay Tiếng Anh Trực Tuyến (bởi CarrotD1scrd):** https://carroti4ch.itch.io/almanac
 - **Giấy phép tài nguyên dịch thuật:** **[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)**
 
@@ -59,7 +83,7 @@ Bộ cài đặt đa ngôn ngữ **Plants vs. Zombies: Fusion (Android)** đư�
 | **Các Thành Viên Đóng Góp Trước Đây** | `Dyna`, `Professor Cherry Zaitsev`, `Dimardan`, `IzzytehWolf`, <code>&#124;&gt;.&lt;&#124;</code>, `Diiax`, `Hetsuko`, `Metroidsans`, `Flow` |
 
 ### 4. Đóng Gói Tĩnh Android, Tối Ưu Giao Diện &amp; Công Cụ Nguồn Mở
-- **Phát triển &amp; bảo trì bộ cài đặt Android:** **Heagon** (https://github.com/Heagon/pvz-fusion-english-android) — Xây dựng pipeline đóng gói tĩnh Unity AssetBundle &amp; biên dịch lại IL2CPP `global-metadata.dat`, tối ưu khung chữ uGUI điện thoại, cơ chế `unity_app_guid` tự làm mới bộ nhớ đệm không mất save và ký đồng bộ Release Keystore.
+- **Phát triển &amp; bảo trì bộ cài đặt Android:** **Heagon** (https://github.com/Heagon/plants-vs-zombies-fusion-android) — Xây dựng pipeline đóng gói tĩnh Unity AssetBundle &amp; biên dịch lại IL2CPP `global-metadata.dat`, tối ưu khung chữ uGUI điện thoại, cơ chế `unity_app_guid` tự làm mới bộ nhớ đệm không mất save và ký đồng bộ Release Keystore.
 - **Ghi nhận các bản port Android cộng đồng tiền nhiệm:** **silvershadow** ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)) và **Joseph Franci** (các bản port Tiếng Anh thế hệ v3.6.1 – v3.9).
 - **Thư viện &amp; công cụ mã nguồn mở sử dụng:** [UnityPy](https://github.com/K0lb3/UnityPy) · [fontTools](https://github.com/fonttools/fonttools) · [Pillow](https://python-pillow.org/) · [Liberation Fonts (`LiberationSans`)](https://github.com/liberationfonts/liberation-fonts) · [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer).
 - **Thương hiệu gốc:** *Plants vs. Zombies* là nhãn hiệu đã đăng ký của **Electronic Arts Inc. (EA) / PopCap Games** (https://www.ea.com/games/plants-vs-zombies). Dự án hoàn toàn miễn phí, phi thương mại, không quảng cáo.
@@ -74,7 +98,7 @@ This unofficial multi-language Android suite is made possible by the generosity 
 ### 1. Original Game Development Team (*Plants vs. Zombies: Fusion* / 植物大战僵尸融合版)
 - **Creator, Producer, Game Designer, Lead Programmer, Animator &amp; Visual Director:** **LanPiaoPiaofly (蓝飘飘fly)**
   - Official Bilibili Space: https://space.bilibili.com/3546619314178489
-- **Co-Designer, Lead Artist &amp; Animator:** **Gfishtus / JiYuTuSi (机鱼吐司 / 机鱼)**
+- **Animation (per the upstream credits):** **Gfishtus / JiYuTuSi (机鱼吐司 / 机鱼)**
 - **Animation &amp; Art Assistant:** **LanDie (蓝蝶)**
 - **Video Production &amp; Editor:** **MengLuo (梦珞)**
 - **Original Production Team Special Thanks:**
@@ -83,7 +107,7 @@ This unofficial multi-language Android suite is made possible by the generosity 
 ### 2. Multi-Language Mod &amp; English Localization (*PVZF-Translation*)
 - **Official Translation Repository:** https://github.com/Teyliu/PVZF-Translation
 - **Translator Mod Source (`PvZ_Fusion_Translator.dll`):** https://github.com/Teyliu/PVZFusionTranslation
-- **Official Discord Server:** https://discord.gg/DPAC5ZVJ8T
+- **Translation community Discord:** https://discord.gg/DPAC5ZVJ8T
 - **Online English Almanac (by CarrotD1scrd):** https://carroti4ch.itch.io/almanac
 - **Translation Files License:** **[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)**
 
@@ -110,7 +134,7 @@ This unofficial multi-language Android suite is made possible by the generosity 
 - **v4.0.5.2 &amp; v4.1 Android Completion:** **Heagon** — +3,837 new v4.1 strings, complete 742-plant Almanac, 176 Travel Buffs, 48/48 localized Vietnamese UI textures, and `LiberationSans` accented font integration.
 
 ### 4. Android Static Porting, Automation &amp; Open-Source Tooling
-- **Maintained by:** **Heagon** (https://github.com/Heagon/pvz-fusion-english-android) — Static Unity bundle &amp; IL2CPP `global-metadata.dat` rebuild pipeline, mobile uGUI overflow fixes, dynamic `unity_app_guid` save-safe update architecture, and unified Release Keystore signing.
+- **Maintained by:** **Heagon** (https://github.com/Heagon/plants-vs-zombies-fusion-android) — Static Unity bundle &amp; IL2CPP `global-metadata.dat` rebuild pipeline, mobile uGUI overflow fixes, dynamic `unity_app_guid` save-safe update architecture, and unified Release Keystore signing.
 - **Prior Community Android Port Pioneers:** **silvershadow** ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)) and **Joseph Franci** (earlier English Android community releases).
 - **Open-Source Tools &amp; Fonts Used:** [UnityPy](https://github.com/K0lb3/UnityPy) · [fontTools](https://github.com/fonttools/fonttools) · [Pillow](https://python-pillow.org/) · [Liberation Fonts (`LiberationSans`)](https://github.com/liberationfonts/liberation-fonts) · [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer).
 - **Franchise Trademark:** *Plants vs. Zombies* is a registered trademark of **Electronic Arts Inc. (EA) / PopCap Games** (https://www.ea.com/games/plants-vs-zombies). Free, non-commercial, ad-free community project.
@@ -125,7 +149,7 @@ This unofficial multi-language Android suite is made possible by the generosity 
 ### 1. 原版游戏制作团队（《植物大战僵尸融合版》 / Plants vs. Zombies RH）
 - **制作人、总策划、主程序、动画制作、美术与视觉导演：** **蓝飘飘fly (LanPiaoPiaofly)**
   - 哔哩哔哩官方主页：https://space.bilibili.com/3546619314178489
-- **联合策划、主美与动画制作：** **机鱼吐司 / 机鱼 (Gfishtus)**
+- **动画与美术协助：** **机鱼吐司 / 机鱼 (Gfishtus)**
 - **动画与美术协助：** **蓝蝶 (LanDie)**
 - **视频剪辑与后期制作：** **梦珞 (MengLuo)**
 - **原版制作组特别鸣谢（按原版名单字母排序）：**
@@ -134,7 +158,7 @@ This unofficial multi-language Android suite is made possible by the generosity 
 ### 2. 多语言翻译模组与英文本地化团队 (*PVZF-Translation*)
 - **官方本地化仓库：** https://github.com/Teyliu/PVZF-Translation
 - **翻译模组开源仓库 (`PvZ_Fusion_Translator.dll`)：** https://github.com/Teyliu/PVZFusionTranslation
-- **官方 Discord 社区：** https://discord.gg/DPAC5ZVJ8T
+- **翻译社区 Discord：** https://discord.gg/DPAC5ZVJ8T
 - **在线英文图鉴（CarrotD1scrd 制作）：** https://carroti4ch.itch.io/almanac
 - **本地化资源许可协议：** **[CC BY-NC 4.0（署名-非商业性使用 4.0 国际）](https://creativecommons.org/licenses/by-nc/4.0/)**
 
@@ -161,7 +185,7 @@ This unofficial multi-language Android suite is made possible by the generosity 
 - **安卓 v4.0.5.2 &amp; v4.1 100% 全量越化补全：** **Heagon** — 补译 4.1 新增 3,837 条文本、完整 742 植物图鉴、176 条旅行词条、48/48 全量越化贴图及 `LiberationSans` 音调字库注入。
 
 ### 4. 安卓静态移植、自动化构建与开源工具致谢
-- **项目维护者：** **Heagon** (https://github.com/Heagon/pvz-fusion-english-android) — 负责 Unity 资源包与 IL2CPP `global-metadata.dat` 静态重编译管线、移动端 uGUI 排版调优、`unity_app_guid` 覆盖安装自动刷新机制及统一 Release Keystore 签名维护。
+- **项目维护者：** **Heagon** (https://github.com/Heagon/plants-vs-zombies-fusion-android) — 负责 Unity 资源包与 IL2CPP `global-metadata.dat` 静态重编译管线、移动端 uGUI 排版调优、`unity_app_guid` 覆盖安装自动刷新机制及统一 Release Keystore 签名维护。
 - **早期社区安卓移植致谢：** **silvershadow** ([pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation)) 与 **Joseph Franci**。
 - **使用的开源工具与字体库：** [UnityPy](https://github.com/K0lb3/UnityPy) · [fontTools](https://github.com/fonttools/fonttools) · [Pillow](https://python-pillow.org/) · [Liberation Fonts (`LiberationSans`)](https://github.com/liberationfonts/liberation-fonts) · [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer)。
 - **商标声明：** 《植物大战僵尸》（*Plants vs. Zombies*）版权归 **Electronic Arts Inc. (EA) / PopCap Games** (https://www.ea.com/games/plants-vs-zombies) 所有。本项目完全免费、无广告、禁止任何商业用途。
