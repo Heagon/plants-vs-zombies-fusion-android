@@ -1,3 +1,5 @@
+[下载 APK](#downloads) · [安装指南](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [English](README.md)
+
 <p align="center">
   <img src="assets/hero-cn.svg" width="880" alt="植物大战僵尸融合版 — 安卓非官方多语言整合移植套件">
 </p>
