@@ -1,0 +1,129 @@
+name: Release color rules
+
+on:
+  workflow_call:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Sync release title colors
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+
+          RED, GREEN, YELLOW = "🔴", "🟢", "🟡"
+          COLORS = RED + GREEN + YELLOW
+          TAG = re.compile(r"^v?(\d+(?:\.\d+)*)(?:(?:-[\w.-]+)?-B\.(\d+(?:\.\d+)*))?$", re.IGNORECASE)
+
+
+          def version_parts(value):
+              parts = [int(number) for number in value.split(".")]
+              while len(parts) > 1 and parts[-1] == 0:
+                  parts.pop()
+              return tuple(parts)
+
+
+          def release_version(tag):
+              match = TAG.fullmatch(tag)
+              if not match:
+                  return (), ()
+              version, build = match.groups()
+              return version_parts(version), version_parts(build) if build else ()
+
+
+          def current_preview(releases):
+              return max(
+                  (release for release in releases if release["prerelease"]),
+                  key=lambda release: (*release_version(release["tag_name"]), release["published_at"]),
+                  default=None,
+              )
+
+
+          def title_changes(releases, stable_id):
+              preview = current_preview(releases)
+              preview_id = preview["id"] if preview else None
+              newest_build = {}
+              for release in releases:
+                  version, build = release_version(release["tag_name"])
+                  if version:
+                      newest_build[version] = max(newest_build.get(version, ()), build)
+
+              for release in releases:
+                  version, build = release_version(release["tag_name"])
+                  if release["id"] == stable_id:
+                      color = GREEN
+                  elif release["id"] == preview_id:
+                      color = YELLOW
+                  elif version and build < newest_build[version]:
+                      color = RED
+                  else:
+                      color = ""
+
+                  old_title = release["name"] or release["tag_name"]
+                  title = re.sub(rf"^(?:[{COLORS}]\s*)+", "", old_title)
+                  if old_title.startswith(GREEN) and color != GREEN:
+                      title = re.sub(r"^\[LATEST\]\s+", "", title, flags=re.IGNORECASE)
+                  new_title = f"{color} {title}" if color else title
+                  if old_title != new_title:
+                      yield release, new_title
+
+
+          def request(url, title=None):
+              headers = {
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+              }
+              data = None
+              if title is not None:
+                  headers["Content-Type"] = "application/json"
+                  data = json.dumps({"name": title}).encode("utf-8")
+              method = "PATCH" if title is not None else "GET"
+              with urlopen(Request(url, data=data, headers=headers, method=method), timeout=15) as response:
+                  return json.load(response)
+
+
+          def sync():
+              repository = os.environ["GITHUB_REPOSITORY"]
+              endpoint = f"https://api.github.com/repos/{repository}/releases"
+              releases = []
+              page = 1
+              while True:
+                  batch = request(f"{endpoint}?per_page=100&page={page}")
+                  releases.extend(release for release in batch if not release["draft"] and release["published_at"])
+                  if len(batch) < 100:
+                      break
+                  page += 1
+
+              try:
+                  stable_id = request(f"{endpoint}/latest")["id"]
+              except HTTPError as error:
+                  if error.code != 404:
+                      raise
+                  stable_id = None
+              if stable_id is not None and not any(
+                  release["id"] == stable_id and not release["prerelease"] for release in releases
+              ):
+                  raise RuntimeError("The latest stable release changed during the scan. Retry with fresh data.")
+
+              changes = list(title_changes(releases, stable_id))
+              for release, title in changes:
+                  updated = request(f"{endpoint}/{release['id']}", title)
+                  if updated["name"] != title:
+                      raise RuntimeError(f"GitHub returned an unexpected title for {release['tag_name']}")
+                  print(f"{release['tag_name']}: {title}")
+              print(f"Updated {len(changes)} of {len(releases)} published release titles.")
+
+
+          if __name__ == "__main__":
+              sync()
+          PY
