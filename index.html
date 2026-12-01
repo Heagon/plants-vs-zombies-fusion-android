@@ -1,105 +1,106 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PvZ Fusion Android APK - English &amp; Vietnamese</title>
+  <title>PVZ Android · Tải APK</title>
+  <meta name="description" content="Tải APK Android cho PVZ Fusion, Gacha, Hybrid Classic và Hybrid Remake. Xem bản ổn định, preview, hướng dẫn cài và lịch sử build.">
   <link rel="canonical" href="https://heagon.github.io/plants-vs-zombies-fusion-android/">
-  <meta name="description" content="Unofficial Android Multi-Language Suite for Plants vs. Zombies: Fusion (v4.0.5.2 Stable & v4.1 Preview). No Root, 100% Save-Preserving Updates across VI / EN / CN.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Plants vs. Zombies: Fusion (Android) — Multi-Language Suite">
-  <meta property="og:description" content="[VI] Bản Việt Hóa · [EN] English · [CN] 中文原版 — Cài đè giữ nguyên 100% Save · No Root Required.">
+  <meta property="og:title" content="PVZ Android · Fusion, Gacha, Hybrid Classic &amp; Hybrid Remake">
+  <meta property="og:description" content="Android APK downloads, installation guides and build history in one place.">
   <meta property="og:image" content="https://raw.githubusercontent.com/Heagon/plants-vs-zombies-fusion-android/main/screenshots/vi_4052_01_main_menu.png">
-  <script>
-    (function () {
-      var BASE = "https://github.com/Heagon/plants-vs-zombies-fusion-android";
-      var DEST = {
-        vi: BASE + "/blob/main/README.vi.md",
-        cn: BASE + "/blob/main/README.cn.md",
-        en: BASE + "#readme"
-      };
-
-      try {
-        var q = new URLSearchParams(window.location.search).get("lang");
-        if (q) {
-          q = q.toLowerCase();
-          if (q.indexOf("vi") === 0) { window.location.replace(DEST.vi); return; }
-          if (q.indexOf("zh") === 0 || q === "cn") { window.location.replace(DEST.cn); return; }
-          if (q.indexOf("en") === 0) { window.location.replace(DEST.en); return; }
-        }
-
-        var langs = (navigator.languages && navigator.languages.length)
-          ? navigator.languages
-          : [navigator.language || navigator.userLanguage || ""];
-
-        for (var i = 0; i < langs.length; i++) {
-          var l = String(langs[i] || "").toLowerCase();
-          if (l.indexOf("vi") === 0) { window.location.replace(DEST.vi); return; }
-          if (l.indexOf("zh") === 0) { window.location.replace(DEST.cn); return; }
-        }
-
-        var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "").toLowerCase();
-        if (tz === "asia/ho_chi_minh" || tz === "asia/saigon" || tz === "asia/hanoi") {
-          window.location.replace(DEST.vi);
-          return;
-        }
-        if (tz === "asia/shanghai" || tz === "asia/chongqing" || tz === "asia/harbin" || tz === "asia/urumqi") {
-          window.location.replace(DEST.cn);
-          return;
-        }
-      } catch (e) {}
-
-      window.location.replace(DEST.en);
-    })();
-  </script>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #0d1117;
-      color: #f0f6fc;
-      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-      padding: 20px;
-    }
-    .card {
-      max-width: 480px;
-      width: 100%;
-      background: linear-gradient(145deg, #0d2418, #111b24);
-      border: 1px solid rgba(63, 185, 80, 0.45);
-      border-radius: 16px;
-      padding: 28px 24px;
-      text-align: center;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
-    }
-    h1 { font-size: 20px; margin: 0 0 8px; }
-    p { font-size: 14px; color: #b1bac4; margin: 0 0 20px; }
-    .btns { display: flex; flex-direction: column; gap: 10px; }
-    a {
-      display: block;
-      padding: 12px 16px;
-      border-radius: 10px;
-      background: #21262d;
-      border: 1px solid #3d444d;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14px;
-    }
-    a.primary { background: #238636; border-color: #56d364; }
-    a:hover { filter: brightness(1.1); }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="language.js" defer></script>
 </head>
 <body>
-  <div class="card">
-    <h1>Plants vs. Zombies: Fusion (Android)</h1>
-    <p>Redirecting to your language on GitHub... / Đang chuyển tới ngôn ngữ của bạn...</p>
-    <div class="btns">
-      <a class="primary" href="https://github.com/Heagon/plants-vs-zombies-fusion-android/blob/main/README.vi.md">[VI] Bản Việt Hóa (Tiếng Việt)</a>
-      <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android#readme">[EN] English Edition</a>
-      <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/blob/main/README.cn.md">[CN] 简体中文主页</a>
-    </div>
+  <div class="shell">
+    <header class="top">
+      <a class="brand" href="./">PVZ <span>ANDROID</span></a>
+      <nav class="languages" aria-label="Ngôn ngữ" data-label="languages">
+        <a href="?lang=vi" lang="vi" data-language="vi" aria-current="page">Tiếng Việt</a>
+        <a href="?lang=en" lang="en" data-language="en">English</a>
+        <a href="?lang=cn" lang="zh-Hans" data-language="cn">简体中文</a>
+      </nav>
+    </header>
+    <main>
+      <div class="intro">
+        <h1 data-copy="title">Tải PVZ cho Android</h1>
+        <p data-copy="subtitle">Chọn game để xem APK, hướng dẫn cài đặt và lịch sử build.</p>
+      </div>
+      <div class="games">
+      <article class="game fusion" data-project="fusion">
+        <img class="game-image" src="https://raw.githubusercontent.com/Heagon/plants-vs-zombies-fusion-android/main/screenshots/vi_4052_01_main_menu.png" decoding="async" alt="">
+        <div class="game-content">
+          <div class="game-heading">
+            <h2>PvZ Fusion</h2>
+            <span class="editions">EN · VI · 中文</span>
+          </div>
+          <p data-copy="fusion">Chọn bản ổn định hoặc chơi thử 4.1 với AutoChess.</p>
+          <div class="actions">
+            <a class="action stable" data-copy="stable" data-readme href="https://github.com/Heagon/plants-vs-zombies-fusion-android/blob/main/README.vi.md#stable-downloads">Bản ổn định</a>
+            <a class="action preview" data-copy="preview" data-readme href="https://github.com/Heagon/plants-vs-zombies-fusion-android/blob/main/README.vi.md#preview-downloads">Bản preview</a>
+          </div>
+          <div class="resources">
+            <a data-copy="install" data-install href="https://github.com/Heagon/plants-vs-zombies-fusion-android/blob/main/docs/INSTALL.md#vi-bản-việt-hóa">Hướng dẫn cài</a>
+            <a data-copy="history" href="https://github.com/Heagon/plants-vs-zombies-fusion-android/blob/main/CHANGELOG.md">Lịch sử build</a>
+          </div>
+        </div>
+      </article>
+      <article class="game gacha" data-project="gacha">
+        <img class="game-image" src="https://raw.githubusercontent.com/Heagon/plants-vs-zombies-gacha-android/main/screenshots/vi_01_menu.png" decoding="async" alt="">
+        <div class="game-content">
+          <div class="game-heading">
+            <h2>PvZ Gacha</h2>
+            <span class="editions">EN · VI · 中文</span>
+          </div>
+          <p data-copy="gacha">Bản Rút Thẻ với ba APK riêng theo ngôn ngữ.</p>
+          <div class="actions">
+            <a class="action stable" data-copy="stable" data-readme href="https://github.com/Heagon/plants-vs-zombies-gacha-android/blob/main/README.vi.md#downloads">Bản ổn định</a>
+          </div>
+          <div class="resources">
+            <a data-copy="install" data-install href="https://github.com/Heagon/plants-vs-zombies-gacha-android/blob/main/docs/INSTALL.md">Hướng dẫn cài</a>
+            <a data-copy="history" href="https://github.com/Heagon/plants-vs-zombies-gacha-android/blob/main/CHANGELOG.md">Lịch sử build</a>
+          </div>
+        </div>
+      </article>
+      <article class="game classic" data-project="hybrid-classic">
+        <img class="game-image" src="https://raw.githubusercontent.com/Heagon/plants-vs-zombies-hybrid-classic-android/main/screenshots/vi_02_main_menu.png" loading="lazy" decoding="async" alt="">
+        <div class="game-content">
+          <div class="game-heading">
+            <h2>PVZ Hybrid Classic</h2>
+            <span class="editions">EN · VI · 中文</span>
+          </div>
+          <p data-copy="classic">Bản Lai Ghép Cổ Điển với thanh điều khiển cảm ứng.</p>
+          <div class="actions">
+            <a class="action stable" data-copy="stable" data-readme href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/blob/main/README.vi.md#downloads">Bản ổn định</a>
+          </div>
+          <div class="resources">
+            <a data-copy="install" data-install href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/blob/main/docs/INSTALL.md#vi-bản-việt-hóa">Hướng dẫn cài</a>
+            <a data-copy="history" href="https://github.com/Heagon/plants-vs-zombies-hybrid-classic-android/blob/main/CHANGELOG.md">Lịch sử build</a>
+          </div>
+        </div>
+      </article>
+      <article class="game remake" data-project="hybrid-remake">
+        <img class="game-image" src="https://raw.githubusercontent.com/Heagon/plants-vs-zombies-hybrid-remake-android/main/screenshots/vi_02_main_menu.png" loading="lazy" decoding="async" alt="">
+        <div class="game-content">
+          <div class="game-heading">
+            <h2>PVZ Hybrid Remake</h2>
+            <span class="editions">EN–VI · 中文</span>
+          </div>
+          <p data-copy="remake">Bản EN–VI đổi ngôn ngữ trong game và bản Trung riêng.</p>
+          <div class="actions">
+            <a class="action stable" data-copy="stable" data-readme href="https://github.com/Heagon/plants-vs-zombies-hybrid-remake-android/blob/main/README.vi.md#downloads">Bản ổn định</a>
+          </div>
+          <div class="resources">
+            <a data-copy="install" data-install href="https://github.com/Heagon/plants-vs-zombies-hybrid-remake-android/blob/main/docs/INSTALL.md#vi-bản-việt-hóa">Hướng dẫn cài</a>
+            <a data-copy="history" href="https://github.com/Heagon/plants-vs-zombies-hybrid-remake-android/blob/main/CHANGELOG.md">Lịch sử build</a>
+          </div>
+        </div>
+      </article>
+      </div>
+    </main>
+    <footer data-copy="footer">Các dự án bản địa hóa cộng đồng của Heagon.</footer>
   </div>
 </body>
 </html>
