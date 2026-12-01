@@ -2,7 +2,7 @@
 
 Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietnamese (Việt hóa).
 
-[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources)
+[Download APK](#downloads) · [Install guide](docs/INSTALL.md) · [Tiếng Việt](README.vi.md) · [Credits & original sources](CREDITS.md#original-sources) · [All four PvZ games](https://heagon.github.io/plants-vs-zombies-fusion-android/?lang=en)
 
 <p align="center">
   <img src="assets/hero-en.svg" width="880" alt="Plants vs. Zombies: Fusion — Unofficial Android Multi-Language Suite">
@@ -13,7 +13,7 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
   <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/Preview-v4.1--B.0.3_AutoChess-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.1-B.0.3"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Build_History-CHANGELOG-0969da?style=flat-square" alt="Build History CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
-  <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Save_Data-100%25_Preserved-2ea043?style=flat-square" alt="100% Save Preserved"></a>
+<a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="Update guide"></a>
   <a href="https://discord.gg/DPAC5ZVJ8T"><img src="https://img.shields.io/badge/Discord-PVZF_Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="PVZF Discord"></a>
 </p>
 
@@ -41,8 +41,7 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
 <a id="downloads"></a>
 ## 📥 APK Downloads
 
-> [!TIP]
-> **100% Save-Preserving Architecture:** Every APK in this repository (**`[EN] English`**, **`[VI] Bản Việt Hóa`**, and **`[CN] Chinese Raw`**) is signed with the same official **Release Keystore**. Simply **install over your existing app (Update)** — **never uninstall** — to update versions or switch languages anytime without losing progress!
+**Before updating or switching editions:** Back up your save. Install over the existing app when Android offers an update for a compatible APK with the same package name and signing certificate. Keep the existing app installed. See the [installation guide](docs/INSTALL.md) for backups and signing conflicts.
 
 ### Which Version Should You Choose?
 
@@ -53,6 +52,7 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
 
 ---
 
+<a id="stable-downloads"></a>
 ### 🟢 v4.0.5.2 (`B.0.1`) — Latest Stable *(Recommended)*
 Full release notes & SHA-256 checksums: **[GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · Build history &amp; rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)**
 
@@ -64,6 +64,7 @@ Full release notes & SHA-256 checksums: **[GitHub Release `v4.0.5.2-B.0.1`](http
 
 ---
 
+<a id="preview-downloads"></a>
 ### 🟡 v4.1 Preview (`B.0.3`) — Odyssey: Evolved (AutoChess) &amp; New Content
 Full release notes & SHA-256 checksums: **[GitHub Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3)** · Build history &amp; previous builds: **[`CHANGELOG.md`](CHANGELOG.md)**
 
@@ -83,7 +84,7 @@ Full release notes & SHA-256 checksums: **[GitHub Release `v4.1-half-translate-B
 
 1. **Download APK:** Pick any build (`[EN]`, `[VI]`, or `[CN]`) from the tables above on your Android phone or tablet (**Android 8.0+**, `arm64-v8a`, ~1.5 GB free storage).
 2. **Install Over Existing App:** Open the downloaded APK and tap **Install / Update** directly over your existing installation (**DO NOT uninstall** the previous app).
-3. **Launch &amp; Play:** Your chosen version/language loads immediately, and **100% of your unlocked plants, coins, Zen Garden, and stage progress (`playerData.json`) remain intact!**
+3. **Launch and verify:** Open the updated app and check your progress before removing the backup.
 
 > [!IMPORTANT]
 > **Switching from a third-party APK for the first time?** If Android reports an *"App not installed (package conflicts with an existing package)"* signature mismatch, back up `/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesRH/files/playerData.json` **before** uninstalling the old app. Follow the step-by-step **[Save Data Backup &amp; Migration Guide (`docs/MIGRATION.md`)](docs/MIGRATION.md)**.

@@ -1,4 +1,4 @@
-[Tải APK](#downloads) · [Hướng dẫn cài đặt](docs/INSTALL.md) · [English](README.md) · [Ghi công & nguồn chính chủ](CREDITS.md#original-sources)
+[Tải APK](#downloads) · [Hướng dẫn cài đặt](docs/INSTALL.md) · [English](README.md) · [Ghi công & nguồn chính chủ](CREDITS.md#original-sources) · [Trang tải 4 game PVZ](https://heagon.github.io/plants-vs-zombies-fusion-android/)
 
 <p align="center">
   <img src="assets/hero-vi.svg" width="880" alt="Plants vs. Zombies: Fusion — Bộ Cài Đặt Đa Ngôn Ngữ Android">
@@ -9,7 +9,7 @@
   <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.1--B.0.3_AutoChess_(Vi%E1%BB%87t_H%C3%B3a_100%25)-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.1-B.0.3 Việt Hóa 100%"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/L%E1%BB%8Bch_S%E1%BB%AD_Build-CHANGELOG-0969da?style=flat-square" alt="Lịch sử bản build CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
-  <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Save_Game-Gi%E1%BB%AF_Nguy%C3%AAn_100%25-2ea043?style=flat-square" alt="Giữ nguyên 100% Save"></a>
+<a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Huong_dan_cap_nhat-APK-2ea043?style=flat-square" alt="Hướng dẫn cập nhật"></a>
   <a href="https://discord.gg/DPAC5ZVJ8T"><img src="https://img.shields.io/badge/Discord-C%E1%BB%99ng_%C4%90%E1%BB%93ng_PVZF-5865F2?style=flat-square&logo=discord&logoColor=white" alt="PVZF Discord"></a>
 </p>
 
@@ -37,8 +37,7 @@
 <a id="downloads"></a>
 ## 📥 Tải Về Bộ Cài APK
 
-> [!TIP]
-> **Cam Kết Giữ Nguyên 100% Save Game:** Tất cả các bản APK trong kho này (**`[VI] Bản Việt Hóa`**, **`[EN] English`**, **`[CN] Trung Gốc`**) đều được ký bằng cùng một **Release Keystore chính thức**. Khi nâng cấp phiên bản mới hoặc đổi qua lại giữa các ngôn ngữ, bạn chỉ cần **bấm Cài đặt đè / Cập nhật (Update)** — **tuyệt đối không gỡ bản cũ** — toàn bộ cây đã mở khóa, tiền vàng và màn chơi sẽ được giữ nguyên vẹn!
+**Trước khi cập nhật hoặc đổi bản:** Sao lưu tiến trình. Nếu APK tương thích, có cùng mã gói và chữ ký, hãy chọn Cập nhật để cài đè và giữ ứng dụng đang cài. Xem [hướng dẫn cài đặt](docs/INSTALL.md#vi-bản-việt-hóa) để sao lưu và xử lý lỗi chữ ký.
 
 ### Nên Chọn Phiên Bản Nào?
 
@@ -49,6 +48,7 @@
 
 ---
 
+<a id="stable-downloads"></a>
 ### 🟢 v4.0.5.2 (`B.0.1`) — Bản Chính Thức Ổn Định *(Khuyên dùng)*
 Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · Lịch sử bản build &amp; tải bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
 
@@ -60,6 +60,7 @@ Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.0.5.2-B.0
 
 ---
 
+<a id="preview-downloads"></a>
 ### 🟡 v4.1 Preview (`B.0.3`) — Chế Độ AutoChess Mới *(Bản Việt Hóa Đã Đạt 100%)*
 Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3)** · Lịch sử bản build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
 
@@ -79,7 +80,7 @@ Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.1-half-tr
 
 1. **Tải file APK:** Chọn phiên bản và ngôn ngữ bạn muốn ở bảng trên (**Android 8.0+**, chip 64-bit `arm64-v8a`, trống tối thiểu ~1.5 GB bộ nhớ).
 2. **Bấm Cài Đặt Đè (Update / Install):** Mở file APK vừa tải về và chọn **Cập nhật / Cài đặt** đè trực tiếp lên game đang có trên máy (**TUYỆT ĐỐI KHÔNG gỡ cài đặt** bản cũ).
-3. **Vào chơi ngay:** Ngôn ngữ/phiên bản mới áp dụng tức thì, **100% dữ liệu cày cuốc, cây trồng, tiền vàng, Vườn Zen (`playerData.json`) được bảo toàn nguyên vẹn!**
+3. **Mở game và kiểm tra:** Kiểm tra tiến trình sau khi cập nhật rồi mới xóa bản sao lưu.
 
 > [!IMPORTANT]
 > **Lần đầu chuyển từ bản APK nguồn khác sang kho này?** Nếu điện thoại báo *"Ứng dụng chưa được cài đặt (xung đột gói)"* do khác chữ ký số, hãy sao lưu tệp `/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesRH/files/playerData.json` ra ngoài **trước khi** gỡ bản cũ. Xem hướng dẫn từng bước tại **[Sao Lưu &amp; Chuyển Dữ Liệu Save (`docs/MIGRATION.md`)](docs/MIGRATION.md#vi-bản-việt-hóa)**.

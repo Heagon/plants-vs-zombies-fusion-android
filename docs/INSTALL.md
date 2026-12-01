@@ -31,7 +31,7 @@
 ### 2. Các bước cài đặt chuẩn
 1. **Tải tệp APK:** Chọn phiên bản mong muốn (**`[VI] Bản Việt Hóa`**, **`[EN] English`**, hoặc **`[CN] Trung Gốc`**) từ [Trang Chủ Tiếng Việt](../README.vi.md#downloads) hoặc mục [Releases](https://github.com/Heagon/pvz-fusion-english-android/releases).
 2. **Kiểm tra tình trạng máy hiện tại:**
-   - **Đang dùng bản tải từ kho này:** Bấm **Cài đặt đè / Cập nhật (Update)** trực tiếp (**tuyệt đối không gỡ bản cũ**) để giữ nguyên 100% dữ liệu chơi.
+   - **Nếu đang dùng APK tương thích từ kho này:** Sao lưu tiến trình, sau đó chọn **Cập nhật** để cài đè khi chữ ký trùng nhau. Giữ ứng dụng đang cài.
    - **Lần đầu chuyển từ APK nguồn khác sang:** Nếu Android báo *"Ứng dụng chưa được cài đặt"* do xung đột chữ ký số, hãy sao lưu tệp `playerData.json` trước khi gỡ bản cũ theo hướng dẫn tại **[MIGRATION.md](MIGRATION.md#vi-bản-việt-hóa)**.
 3. **Cấp quyền cài đặt tệp APK (nếu cài lần đầu):**
    - Vào **Cài đặt → Ứng dụng → Trình duyệt / Quản lý tệp** → Bật **Cho phép cài đặt ứng dụng không rõ nguồn gốc**.
@@ -85,7 +85,7 @@
 ### 2. 安装步骤
 1. **下载安装包：** 前往 [中文主页](../README.cn.md#downloads) 或 [Releases](https://github.com/Heagon/pvz-fusion-english-android/releases) 下载所需版本（**`[CN] 中文原版`**、**`[VI] 越化版`** 或 **`[EN] 英文版`**）。
 2. **安全安装方式：**
-   - **本仓库版本升级或切换语言：** 直接点击 **更新 / 安装** 覆盖安装（**切勿卸载旧版**），所有存档自动无损继承。
+   - **已安装兼容版本：** 先备份存档。包名、签名一致时，请选择**更新**以覆盖安装，并保留已安装的应用。
    - **首次从其他第三方签名安装包迁移：** 若提示签名不一致冲突，请先参照 **[MIGRATION.md](MIGRATION.md#cn-简体中文)** 备份 `playerData.json`，再卸载旧版并安装本包。
 3. **开启未知来源安装权限：**
    - 手机 **设置 → 应用管理 → 对应浏览器或文件管理器** → 开启 **允许安装未知应用**。

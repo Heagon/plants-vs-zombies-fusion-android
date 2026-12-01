@@ -22,7 +22,7 @@ Every Android APK published in this repository carries an explicit, immutable bu
   - **`B.0.2`, `B.0.3`, ...** — Bug fixes, crash hotfixes, translation updates, or UI/texture refinements for the same game version.
   - **`B.1.0`, ...** — Major overhaul/milestone for the same game version.
   - Resets to **`B.0.1`** when the upstream *PvZ: Fusion* version updates (e.g., `4.1` → `4.2`).
-- **Immutable Releases (No Overwriting) & Save-Safe Rollback:** Every build receives its **own dedicated GitHub Release** — existing releases are **never overwritten** (`--clobber` prohibited). All releases share the same official Release Keystore and dynamic `unity_app_guid`, so upgrading (`B.0.1 → B.0.2`), switching languages (`[VI] ↔ [EN] ↔ [CN]`), or rolling back (`B.0.2 → B.0.1`) via in-place **Update (never uninstall)** preserves 100% of your `playerData.json` save data.
+- **Immutable Releases (No Overwriting) & Save-Safe Rollback:** Every build receives its **own dedicated GitHub Release** — existing releases are **never overwritten** (`--clobber` prohibited). The editions use the same signing certificate. Back up your save before switching builds. Use an in-place update for compatible APKs. See the [installation guide](docs/INSTALL.md) if Android reports a signing conflict.
 
 ---
 

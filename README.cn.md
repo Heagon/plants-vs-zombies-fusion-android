@@ -9,7 +9,7 @@
   <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E9%A2%84%E8%A7%88%E7%89%88-v4.1--B.0.3_%E8%87%AA%E8%B5%B0%E6%A3%8B-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.1-B.0.3"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA%E5%8E%86%E5%8F%B2-CHANGELOG-0969da?style=flat-square" alt="构建历史 CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
-  <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/%E6%9C%AC%E5%9C%B0%E5%AD%98%E6%A1%A3-100%25_%E6%97%A0%E6%8D%9F%E4%BF%9D%E7%95%99-2ea043?style=flat-square" alt="100% 保留存档"></a>
+<a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
   <a href="https://discord.gg/DPAC5ZVJ8T"><img src="https://img.shields.io/badge/Discord-PVZF_%E7%A4%BE%E5%8C%BA-5865F2?style=flat-square&logo=discord&logoColor=white" alt="PVZF Discord"></a>
 </p>
 
@@ -37,8 +37,7 @@
 <a id="downloads"></a>
 ## 📥 APK 下载专区
 
-> [!TIP]
-> **统一签名 · 100% 无损保留存档：** 本仓库发布的所有安装包（**`[CN] 中文原版`**、**`[VI] 越化版`**、**`[EN] 英文版`**）均采用同一份项目官方签名证书（**Release Keystore**）打包。无论升级新版本还是在不同语言之间来回切换，只需**直接覆盖安装（点击更新）**——**切勿卸载旧版本**——即可 100% 完整保留全部通关进度、解锁植物与金币数据！
+**更新或切换版本前：** 请先备份存档。安装包兼容且包名、签名一致时，请选择**更新**以覆盖安装，并保留已安装的应用。备份与签名冲突处理见[安装指南](docs/INSTALL.md#cn-简体中文)。
 
 ### 版本选择指南
 
@@ -49,6 +48,7 @@
 
 ---
 
+<a id="stable-downloads"></a>
 ### 🟢 v4.0.5.2 (`B.0.1`) — 正式稳定版 *(全员推荐)*
 完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · 构建历史与回退存档：**[`CHANGELOG.md`](CHANGELOG.md)**
 
@@ -60,6 +60,7 @@
 
 ---
 
+<a id="preview-downloads"></a>
 ### 🟡 v4.1 Preview (`B.0.3`) — 自走棋远征与新内容尝鲜版
 完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.1-half-translate-B.0.3`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.3)** · 构建历史与旧版：**[`CHANGELOG.md`](CHANGELOG.md)**
 
@@ -79,7 +80,7 @@
 
 1. **下载安装包：** 在上方表格选择任意语言版本的 APK 下载至手机或平板（需 **Android 8.0+**、`arm64-v8a` 64 位架构、预留约 1.5 GB 存储空间）。
 2. **直接覆盖安装：** 打开下载好的 APK，直接点击 **安装 / 更新** 覆盖当前设备上的游戏版本（**切勿卸载旧版本**）。
-3. **启动即玩：** 新版本或新语言立即生效，**所有关卡进度、已解锁植物、禅境花园及金币存档（`playerData.json`）均 100% 无损保留！**
+3. **启动并检查：** 更新后打开游戏，确认进度无误后再删除备份。
 
 > [!IMPORTANT]
 > **首次从其他第三方签名安装包迁移？** 若安卓系统提示 *“应用未安装（与现有软件包签名冲突）”*，请务必在卸载旧版**之前**将 `/sdcard/Android/data/com.LanPiaoPiao.PlantsVsZombiesRH/files/playerData.json` 备份到安全目录。详细步骤请参阅 **[存档备份与迁移指南 (`docs/MIGRATION.md`)](docs/MIGRATION.md#cn-简体中文)**。
