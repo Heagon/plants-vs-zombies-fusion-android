@@ -46,14 +46,54 @@ a:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
 .game h2 { margin: 0; font-size: clamp(1.2rem, 2.6vw, 1.65rem); line-height: 1.25; }
 .editions { color: #b6c9ae; white-space: nowrap; font-size: .875rem; }
 .game p { margin: .55rem 0 1rem; line-height: 1.45; color: #cbd7c6; }
-.actions { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; margin-top: auto; }
-.action { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .45rem .8rem; border: 1px solid; border-radius: .5rem; font-weight: 700; font-size: .94rem; }
-.action::before { content: ""; flex: none; width: .53rem; height: .53rem; border-radius: 50%; background: currentColor; }
-.stable { background: #294b21; color: #d5f8bc; border-color: #58814a; }
-.stable:hover { background: #365b2c; }
-.preview { background: #443719; color: #ffe392; border-color: #847047; }
-.preview:hover { background: #514222; }
-.resources { display: flex; gap: .35rem 1rem; flex-wrap: wrap; margin-top: .65rem; }
+.downloads { display: grid; gap: .65rem; }
+.release {
+  padding: .65rem .75rem .75rem;
+  border: 1px solid var(--release-border);
+  border-radius: .6rem;
+  background: var(--release-background);
+}
+.stable {
+  --release-border: #537746;
+  --release-background: #202f1d;
+  --release-accent: #cff3b7;
+  --button-background: #294b21;
+  --button-hover: #365b2c;
+}
+.preview {
+  --release-border: #847047;
+  --release-background: #312a1b;
+  --release-accent: #ffe392;
+  --button-background: #443719;
+  --button-hover: #514222;
+}
+.release-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .2rem .75rem;
+  margin-bottom: .45rem;
+  font-size: .9rem;
+}
+.status { display: inline-flex; align-items: center; gap: .45rem; color: var(--release-accent); font-weight: 750; }
+.status::before { content: ""; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; }
+.version { color: #d4dfcf; text-decoration: underline; text-underline-offset: .16em; }
+.apk-links { display: flex; flex-wrap: wrap; gap: .45rem; }
+.apk {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .4rem .7rem;
+  border: 1px solid var(--release-border);
+  border-radius: .45rem;
+  background: var(--button-background);
+  color: #f3f7ef;
+  font-size: .94rem;
+  font-weight: 700;
+}
+.apk:hover { background: var(--button-hover); }
+.resources { display: flex; gap: .35rem 1rem; flex-wrap: wrap; margin-top: auto; padding-top: .65rem; }
 .resources a { color: #cddbc8; text-decoration: underline; text-underline-offset: .16em; font-size: .9rem; line-height: 1.5; padding-block: .32rem; }
 .resources a:hover { color: #fff; }
 footer { margin-top: 1.6rem; padding-block: 1.3rem 1.7rem; border-top: 1px solid #34452f; color: #bdcbb8; font-size: .88rem; }
