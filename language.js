@@ -1,3 +1,5 @@
+import { refreshDownloads } from "./releases.js";
+
 (() => {
   const text = {
     vi: {
@@ -5,7 +7,7 @@
       subtitle: "Chọn game để xem APK, hướng dẫn cài đặt và lịch sử build.",
       stable: "Bản ổn định", preview: "Bản preview", details: "Chi tiết APK", install: "Hướng dẫn cài",
       history: "Lịch sử build", footer: "Các dự án bản địa hóa cộng đồng của Heagon.",
-      fusion: "Chọn bản ổn định hoặc chơi thử 4.1 với AutoChess.",
+      fusion: "Chọn bản ổn định hoặc trải nghiệm tính năng mới với bản preview.",
       gacha: "Bản Rút Thẻ với ba APK riêng theo ngôn ngữ.",
       classic: "Bản Lai Ghép Cổ Điển với thanh điều khiển cảm ứng.",
       remake: "Bản EN–VI đổi ngôn ngữ trong game và bản Trung riêng."
@@ -15,7 +17,7 @@
       subtitle: "Choose a game to find its APKs, installation guide, and build history.",
       stable: "Stable release", preview: "Preview release", details: "APK details", install: "Installation guide",
       history: "Build history", footer: "Community localization projects by Heagon.",
-      fusion: "Choose the stable release or try 4.1 with AutoChess.",
+      fusion: "Choose the stable release or try new features in the preview.",
       gacha: "Gacha Edition with separate English, Vietnamese, and Chinese APKs.",
       classic: "Hybrid Classic with a floating touch-control bar.",
       remake: "Switch languages in the EN–VI edition or download the separate Chinese APK."
@@ -25,7 +27,7 @@
       subtitle: "选择游戏，查看安装包、安装指南和构建历史。",
       stable: "正式版", preview: "预览版", details: "安装包详情", install: "安装指南",
       history: "构建历史", footer: "由 Heagon 维护的社区本地化项目。",
-      fusion: "选择正式版，或体验含自走棋的 4.1 预览版。",
+      fusion: "选择正式版，或在预览版中体验新功能。",
       gacha: "抽卡版提供中文、越南语和英语安装包。",
       classic: "带悬浮触控栏的杂交经典版。",
       remake: "英越版支持游戏内切换语言，另提供独立中文版安装包。"
@@ -65,4 +67,5 @@
     const section = { vi: "#vi-bản-việt-hóa", cn: "#cn-简体中文", en: "" }[installLocale];
     install.href = install.href.split("#")[0] + section;
   });
+  refreshDownloads(copy);
 })();
