@@ -59,16 +59,34 @@ function selectRelease(releases, channel, editions, repositoryUrl) {
   return best;
 }
 
+const CACHE_TTL_MS = 5 * 60 * 1000;
+
+async function fetchReleases(repository) {
+  const key = "pvz-releases:" + repository;
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(key) || "null");
+    if (cached && Date.now() - cached.savedAt < CACHE_TTL_MS && Array.isArray(cached.releases)) {
+      return cached.releases;
+    }
+  } catch {}
+  const response = await fetch("https://api.github.com/repos/" + repository + "/releases?per_page=30", {
+    signal: AbortSignal.timeout(6500)
+  });
+  if (!response.ok) return null;
+  const releases = await response.json();
+  if (!Array.isArray(releases)) return null;
+  try {
+    sessionStorage.setItem(key, JSON.stringify({ savedAt: Date.now(), releases }));
+  } catch {}
+  return releases;
+}
+
 async function refreshCard(card, labels) {
   const project = card.dataset.project;
   const repository = "Heagon/plants-vs-zombies-" + project + "-android";
   const repositoryUrl = "https://github.com/" + repository;
-  const response = await fetch("https://api.github.com/repos/" + repository + "/releases?per_page=30", {
-    signal: AbortSignal.timeout(6500)
-  });
-  if (!response.ok) return;
-  const releases = await response.json();
-  if (!Array.isArray(releases)) return;
+  const releases = await fetchReleases(repository);
+  if (!releases) return;
 
   const downloads = card.querySelector(".downloads");
   const stable = downloads.querySelector(".stable");

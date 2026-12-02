@@ -10,7 +10,8 @@ import { refreshDownloads } from "./releases.js";
       fusion: "Chọn bản ổn định hoặc trải nghiệm tính năng mới với bản preview.",
       gacha: "Bản Rút Thẻ với ba APK riêng theo ngôn ngữ.",
       classic: "Bản Lai Ghép Cổ Điển với thanh điều khiển cảm ứng.",
-      remake: "Bản EN–VI đổi ngôn ngữ trong game và bản Trung riêng."
+      remake: "Bản EN–VI đổi ngôn ngữ trong game và bản Trung riêng.",
+      ultimate: "Bản Tinh Hoa tổng hợp nội dung đặc sắc với ba APK theo ngôn ngữ."
     },
     en: {
       html: "en", languages: "Language", title: "Download PVZ for Android",
@@ -20,7 +21,8 @@ import { refreshDownloads } from "./releases.js";
       fusion: "Choose the stable release or try new features in the preview.",
       gacha: "Gacha Edition with separate English, Vietnamese, and Chinese APKs.",
       classic: "Hybrid Classic with a floating touch-control bar.",
-      remake: "Switch languages in the EN–VI edition or download the separate Chinese APK."
+      remake: "Switch languages in the EN–VI edition or download the separate Chinese APK.",
+      ultimate: "Ultimate Edition with separate English, Vietnamese, and Chinese APKs."
     },
     cn: {
       html: "zh-Hans", languages: "语言", title: "PVZ 安卓版下载",
@@ -30,7 +32,8 @@ import { refreshDownloads } from "./releases.js";
       fusion: "选择正式版，或在预览版中体验新功能。",
       gacha: "抽卡版提供中文、越南语和英语安装包。",
       classic: "带悬浮触控栏的杂交经典版。",
-      remake: "英越版支持游戏内切换语言，另提供独立中文版安装包。"
+      remake: "英越版支持游戏内切换语言，另提供独立中文版安装包。",
+      ultimate: "精华版提供中文、越南语和英语三个独立安装包。"
     }
   };
 
@@ -63,7 +66,7 @@ import { refreshDownloads } from "./releases.js";
       link.href = link.href.replace("README.vi.md", readme);
     });
     const install = card.querySelector("[data-install]");
-    const installLocale = project === "gacha" ? "en" : readmeLocale;
+    const installLocale = project === "gacha" || project === "ultimate" ? "en" : readmeLocale;
     const section = { vi: "#vi-bản-việt-hóa", cn: "#cn-简体中文", en: "" }[installLocale];
     install.href = install.href.split("#")[0] + section;
   });
