@@ -84,12 +84,14 @@ button:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
 .release-meta { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; }
 .version { color: #d4dfcf; text-decoration: underline; text-underline-offset: .16em; }
 .release-count { color: #9db296; font-size: .82rem; font-variant-numeric: tabular-nums; }
-.apk-links { display: flex; flex-wrap: wrap; gap: .45rem; }
+.apk-links { display: flex; flex-wrap: wrap; gap: .5rem; }
+.apk-slot { display: grid; gap: .24rem; }
 .apk {
   display: inline-flex;
   align-items: center;
-  min-height: 2.75rem;
-  padding: .4rem .75rem;
+  justify-content: center;
+  min-height: 2.6rem;
+  padding: .4rem .8rem;
   border: 1px solid var(--release-border);
   border-radius: .45rem;
   background: var(--button-background);
@@ -98,6 +100,19 @@ button:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
   font-weight: 700;
 }
 .apk:hover { background: var(--button-hover); }
+.apk-dl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .2rem .5rem;
+  border: 1px solid color-mix(in srgb, var(--release-border) 55%, transparent);
+  border-radius: .38rem;
+  background: rgba(0, 0, 0, .2);
+  color: #b7c8b1;
+  font-size: .78rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
 .resources { display: flex; gap: .35rem 1rem; flex-wrap: wrap; align-items: center; margin-top: auto; padding-top: .65rem; }
 .resources a,
 .resource-stats {

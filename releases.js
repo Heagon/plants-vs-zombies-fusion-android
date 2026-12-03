@@ -147,6 +147,26 @@ async function fetchReleases(repository, force = false) {
   }
 }
 
+function setApkCount(link, count, formatter, labels) {
+  let slot = link.parentElement?.classList.contains("apk-slot") ? link.parentElement : null;
+  if (!slot) {
+    slot = document.createElement("div");
+    slot.className = "apk-slot";
+    link.replaceWith(slot);
+    slot.append(link);
+  }
+  let box = slot.querySelector(".apk-dl");
+  if (!box) {
+    box = document.createElement("span");
+    box.className = "apk-dl";
+    slot.append(box);
+  }
+  const formatted = formatter.format(count);
+  box.textContent = "↓ " + formatted;
+  box.title = labels.downloads.replace("{n}", formatted);
+  box.setAttribute("aria-label", labels.downloads.replace("{n}", formatted));
+}
+
 function setReleaseCount(section, count, formatter, labels) {
   const heading = section.querySelector(".release-heading");
   let meta = heading.querySelector(".release-meta");
@@ -383,6 +403,7 @@ async function refreshCard(card, labels, formatter, force, onOpenStats) {
       const asset = release.assets.get(link.lang || "en-vi");
       if (!asset) continue;
       link.href = asset.url;
+      setApkCount(link, asset.downloads, formatter, labels);
     }
     if (!current) downloads.append(section);
   }
