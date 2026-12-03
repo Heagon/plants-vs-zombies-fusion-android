@@ -208,12 +208,13 @@ function renderStatsView() {
   const grandTotal = games.reduce((sum, g) => sum + g.total, 0);
   const totalVersions = games.reduce((sum, g) => sum + g.releases.length, 0);
 
-  const kpiTotal = document.getElementById("kpi-total");
-  const kpiVersions = document.getElementById("kpi-versions");
-  const kpiGames = document.getElementById("kpi-games");
-  if (kpiTotal) kpiTotal.textContent = formatter.format(grandTotal);
-  if (kpiVersions) kpiVersions.textContent = formatter.format(totalVersions);
-  if (kpiGames) kpiGames.textContent = formatter.format(games.length);
+  const summaryLine = document.getElementById("stats-summary-line");
+  if (summaryLine) {
+    summaryLine.textContent = labels.statsSummary
+      .replace("{total}", formatter.format(grandTotal))
+      .replace("{versions}", formatter.format(totalVersions))
+      .replace("{games}", formatter.format(games.length));
+  }
 
   // Filter pills
   filtersEl.replaceChildren();
@@ -443,10 +444,10 @@ export async function refreshDownloads(labels, { force = false, initialFilter = 
   state.games = loadedGames;
   const grandTotal = loadedGames.reduce((sum, g) => sum + g.total, 0);
 
-  const tabTotal = document.getElementById("tab-total");
-  if (tabTotal && loadedGames.length > 0) {
-    tabTotal.textContent = formatter.format(grandTotal);
-    tabTotal.hidden = false;
+  const footerStats = document.getElementById("footer-stats");
+  if (footerStats && loadedGames.length > 0) {
+    footerStats.textContent = labels.footerStats.replace("{n}", formatter.format(grandTotal));
+    footerStats.hidden = false;
   }
 
   const statsNote = document.getElementById("stats-note");
