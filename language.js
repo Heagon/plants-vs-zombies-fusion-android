@@ -12,6 +12,8 @@ import { refreshDownloads, setStatsFilter } from "./releases.js";
       classic: "Bản Lai Ghép Cổ Điển với thanh điều khiển cảm ứng.",
       remake: "Bản EN–VI đổi ngôn ngữ trong game và bản Trung riêng.",
       ultimate: "Bản Tinh Hoa tổng hợp nội dung đặc sắc với ba APK theo ngôn ngữ.",
+      spatula: "Bản Xẻng Vàng phong cách cờ nhân phẩm với ba APK theo ngôn ngữ.",
+      shenren: "Bản Thần Nhân cổ điển cải tiến với ba APK riêng theo ngôn ngữ.",
       downloads: "{n} lượt tải", cardStats: "Lượt tải ({n})",
       footerStats: "Thống kê lượt tải ({n})", statsTitle: "Thống kê lượt tải",
       statsSummary: "{total} lượt tải · {versions} phiên bản · {games} game",
@@ -30,6 +32,8 @@ import { refreshDownloads, setStatsFilter } from "./releases.js";
       classic: "Hybrid Classic with a floating touch-control bar.",
       remake: "Switch languages in the EN–VI edition or download the separate Chinese APK.",
       ultimate: "Ultimate Edition with separate English, Vietnamese, and Chinese APKs.",
+      spatula: "Golden Spatula Edition with separate English, Vietnamese, and Chinese APKs.",
+      shenren: "Shenren Edition with separate English, Vietnamese, and Chinese APKs.",
       downloads: "{n} downloads", cardStats: "Downloads ({n})",
       footerStats: "Download stats ({n})", statsTitle: "Download statistics",
       statsSummary: "{total} downloads · {versions} releases · {games} games",
@@ -48,6 +52,8 @@ import { refreshDownloads, setStatsFilter } from "./releases.js";
       classic: "带悬浮触控栏的杂交经典版。",
       remake: "英越版支持游戏内切换语言，另提供独立中文版安装包。",
       ultimate: "精华版提供中文、越南语和英语三个独立安装包。",
+      spatula: "金铲铲版提供中文、越南语和英语三个独立安装包。",
+      shenren: "神人版提供中文、越南语和英语三个独立安装包。",
       downloads: "{n} 次下载", cardStats: "下载量（{n}）",
       footerStats: "下载统计（{n}）", statsTitle: "下载统计",
       statsSummary: "{total} 次下载 · {versions} 个版本 · {games} 款游戏",
@@ -90,7 +96,7 @@ import { refreshDownloads, setStatsFilter } from "./releases.js";
       link.href = link.href.replace("README.vi.md", readme);
     });
     const install = card.querySelector("[data-install]");
-    const installLocale = project === "gacha" || project === "ultimate" ? "en" : readmeLocale;
+    const installLocale = ["gacha", "ultimate", "golden-spatula", "shenren"].includes(project) ? "en" : readmeLocale;
     const section = { vi: "#vi-bản-việt-hóa", cn: "#cn-简体中文", en: "" }[installLocale];
     install.href = install.href.split("#")[0] + section;
   });
