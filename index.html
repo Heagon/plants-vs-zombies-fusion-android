@@ -25,15 +25,19 @@
     </header>
     <main>
       <div class="intro">
-        <h1 data-copy="title">Tải PVZ cho Android</h1>
-        <p data-copy="subtitle">Chọn game để xem APK, hướng dẫn cài đặt và lịch sử build.</p>
-        <div class="stats-bar" id="stats-bar" hidden>
-          <span class="stats-total" id="stats-total"></span>
-          <button type="button" class="stats-refresh" id="stats-refresh" data-copy="refresh">Làm mới</button>
-          <span class="stats-note" id="stats-note" hidden></span>
+        <div class="intro-copy">
+          <h1 data-copy="title">Tải PVZ cho Android</h1>
+          <p data-copy="subtitle">Chọn game để xem APK, hướng dẫn cài đặt và lịch sử build.</p>
+        </div>
+        <div class="view-tabs" role="tablist" aria-label="Chế độ xem" data-label="views">
+          <button type="button" class="view-tab" role="tab" data-view="downloads" aria-selected="true" data-copy="tabDownloads">Tải APK</button>
+          <button type="button" class="view-tab" role="tab" data-view="stats" aria-selected="false">
+            <span data-copy="tabStats">Thống kê</span>
+            <span class="tab-count" id="tab-total" hidden></span>
+          </button>
         </div>
       </div>
-      <div class="games">
+      <div class="games" id="view-downloads">
       <article class="game fusion" data-project="fusion">
         <img class="game-image" src="https://raw.githubusercontent.com/Heagon/plants-vs-zombies-fusion-android/main/screenshots/vi_4052_01_main_menu.png" decoding="async" alt="">
         <div class="game-content">
@@ -185,6 +189,30 @@
         </div>
       </article>
       </div>
+      <section class="stats-panel" id="view-stats" aria-live="polite" hidden>
+        <div class="stats-summary">
+          <div class="kpi-grid">
+            <div class="kpi">
+              <span class="kpi-label" data-copy="kpiTotal">Tổng lượt tải</span>
+              <strong class="kpi-value" id="kpi-total">—</strong>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label" data-copy="kpiVersions">Phiên bản đã phát hành</span>
+              <strong class="kpi-value" id="kpi-versions">—</strong>
+            </div>
+            <div class="kpi">
+              <span class="kpi-label" data-copy="kpiGames">Trò chơi</span>
+              <strong class="kpi-value" id="kpi-games">—</strong>
+            </div>
+          </div>
+          <div class="stats-actions">
+            <span class="stats-note" id="stats-note" hidden></span>
+            <button type="button" class="stats-refresh" id="stats-refresh" data-copy="refresh">Làm mới</button>
+          </div>
+        </div>
+        <div class="stats-filters" id="stats-filters" role="group" aria-label="Lọc theo game"></div>
+        <div class="stats-groups" id="stats-groups"></div>
+      </section>
     </main>
     <footer data-copy="footer">Các dự án bản địa hóa cộng đồng của Heagon.</footer>
   </div>
