@@ -11,7 +11,11 @@ import { refreshDownloads } from "./releases.js";
       gacha: "Bản Rút Thẻ với ba APK riêng theo ngôn ngữ.",
       classic: "Bản Lai Ghép Cổ Điển với thanh điều khiển cảm ứng.",
       remake: "Bản EN–VI đổi ngôn ngữ trong game và bản Trung riêng.",
-      ultimate: "Bản Tinh Hoa tổng hợp nội dung đặc sắc với ba APK theo ngôn ngữ."
+      ultimate: "Bản Tinh Hoa tổng hợp nội dung đặc sắc với ba APK theo ngôn ngữ.",
+      downloads: "{n} lượt tải", totalDownloads: "Tổng lượt tải: {n}",
+      versionStats: "Thống kê từng phiên bản ({n})", previewTag: "Preview",
+      refresh: "Làm mới", refreshing: "Đang tải...",
+      rateLimited: "Một số số liệu đang dùng bản lưu tạm (giới hạn GitHub API)."
     },
     en: {
       html: "en", languages: "Language", title: "Download PVZ for Android",
@@ -22,7 +26,11 @@ import { refreshDownloads } from "./releases.js";
       gacha: "Gacha Edition with separate English, Vietnamese, and Chinese APKs.",
       classic: "Hybrid Classic with a floating touch-control bar.",
       remake: "Switch languages in the EN–VI edition or download the separate Chinese APK.",
-      ultimate: "Ultimate Edition with separate English, Vietnamese, and Chinese APKs."
+      ultimate: "Ultimate Edition with separate English, Vietnamese, and Chinese APKs.",
+      downloads: "{n} downloads", totalDownloads: "Total downloads: {n}",
+      versionStats: "Downloads by version ({n})", previewTag: "Preview",
+      refresh: "Refresh", refreshing: "Refreshing...",
+      rateLimited: "Some counts are cached due to GitHub API rate limits."
     },
     cn: {
       html: "zh-Hans", languages: "语言", title: "PVZ 安卓版下载",
@@ -33,7 +41,11 @@ import { refreshDownloads } from "./releases.js";
       gacha: "抽卡版提供中文、越南语和英语安装包。",
       classic: "带悬浮触控栏的杂交经典版。",
       remake: "英越版支持游戏内切换语言，另提供独立中文版安装包。",
-      ultimate: "精华版提供中文、越南语和英语三个独立安装包。"
+      ultimate: "精华版提供中文、越南语和英语三个独立安装包。",
+      downloads: "{n} 次下载", totalDownloads: "总下载量：{n}",
+      versionStats: "各版本下载统计（{n}）", previewTag: "预览版",
+      refresh: "刷新", refreshing: "刷新中...",
+      rateLimited: "受 GitHub API 频率限制，部分数据使用缓存。"
     }
   };
 
@@ -70,5 +82,18 @@ import { refreshDownloads } from "./releases.js";
     const section = { vi: "#vi-bản-việt-hóa", cn: "#cn-简体中文", en: "" }[installLocale];
     install.href = install.href.split("#")[0] + section;
   });
+  const refreshButton = document.getElementById("stats-refresh");
+  if (refreshButton) {
+    refreshButton.addEventListener("click", async () => {
+      refreshButton.disabled = true;
+      refreshButton.textContent = copy.refreshing;
+      try {
+        await refreshDownloads(copy, { force: true });
+      } finally {
+        refreshButton.textContent = copy.refresh;
+        refreshButton.disabled = false;
+      }
+    });
+  }
   refreshDownloads(copy);
 })();

@@ -9,7 +9,9 @@
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 0; }
 a { color: inherit; text-decoration: none; }
-a:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
 .shell { width: min(100% - 2.5rem, 69rem); margin-inline: auto; }
 
 .top {
@@ -30,6 +32,35 @@ a:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
 .intro { padding-block: clamp(2rem, 5vw, 3.4rem) 1.6rem; }
 .intro h1 { margin: 0; font-size: clamp(2.1rem, 5vw, 3.65rem); line-height: 1.1; letter-spacing: -.045em; }
 .intro p { color: #c3d0be; margin: .85rem 0 0; line-height: 1.55; }
+.stats-bar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .85rem;
+  margin-top: 1rem;
+  padding: .42rem .75rem;
+  border: 1px solid #34452f;
+  border-radius: .65rem;
+  background: #182417;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.stats-bar[hidden] { display: none; }
+.stats-total { color: #cff3b7; font-weight: 700; }
+.stats-refresh {
+  padding: .25rem .6rem;
+  border: 1px solid #48613f;
+  border-radius: .4rem;
+  background: #22341e;
+  color: #e4f2dc;
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.stats-refresh:hover:not(:disabled) { background: #2e4528; color: #fff; }
+.stats-refresh:disabled { opacity: .6; cursor: wait; }
+.stats-note { color: #e2c98d; font-size: .82rem; }
 .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .game {
   display: flex;
@@ -44,7 +75,19 @@ a:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
 .game-content { display: flex; flex: 1; flex-direction: column; padding: 1.15rem; }
 .game-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem 1rem; }
 .game h2 { margin: 0; font-size: clamp(1.2rem, 2.6vw, 1.65rem); line-height: 1.25; }
+.game-meta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; }
 .editions { color: #b6c9ae; white-space: nowrap; font-size: .875rem; }
+.game-downloads {
+  padding: .15rem .5rem;
+  border: 1px solid #3c5335;
+  border-radius: 999px;
+  background: #20311d;
+  color: #cff3b7;
+  font-size: .8rem;
+  font-weight: 650;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
 .game p { margin: .55rem 0 1rem; line-height: 1.45; color: #cbd7c6; }
 .downloads { display: grid; gap: .65rem; }
 .release {
@@ -79,10 +122,19 @@ a:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
 .status { display: inline-flex; align-items: center; gap: .45rem; color: var(--release-accent); font-weight: 750; }
 .status::before { content: ""; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; }
 .version { color: #d4dfcf; text-decoration: underline; text-underline-offset: .16em; }
+.release-meta { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .55rem; }
+.release-downloads {
+  color: var(--release-accent);
+  font-size: .82rem;
+  font-weight: 650;
+  opacity: .9;
+  font-variant-numeric: tabular-nums;
+}
 .apk-links { display: flex; flex-wrap: wrap; gap: .45rem; }
 .apk {
   display: inline-flex;
   align-items: center;
+  gap: .45rem;
   min-height: 2.75rem;
   padding: .4rem .7rem;
   border: 1px solid var(--release-border);
@@ -93,6 +145,99 @@ a:focus-visible { outline: 2px solid #e8ffaf; outline-offset: 4px; }
   font-weight: 700;
 }
 .apk:hover { background: var(--button-hover); }
+.apk-count {
+  padding: .08rem .4rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, .28);
+  color: #dce9d6;
+  font-size: .78rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.version-stats {
+  margin-top: .75rem;
+  border: 1px solid #30422b;
+  border-radius: .55rem;
+  background: #141e13;
+}
+.version-stats summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .55rem .75rem;
+  color: #c8d9c1;
+  font-size: .86rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.version-stats summary::-webkit-details-marker { display: none; }
+.version-stats summary::after {
+  content: "▾";
+  color: #9cb593;
+  transition: transform .15s ease;
+}
+.version-stats[open] summary::after { transform: rotate(180deg); }
+.version-stats summary:hover { color: #eef7e9; }
+.version-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 .7rem .65rem;
+  display: grid;
+  gap: .55rem;
+  max-height: 18rem;
+  overflow-y: auto;
+  border-top: 1px solid #263522;
+}
+.version-item {
+  padding-top: .55rem;
+  border-top: 1px solid #22301e;
+}
+.version-item:first-child { border-top: 0; }
+.version-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem .6rem;
+  font-size: .83rem;
+}
+.version-row-left,
+.version-row-right { display: inline-flex; align-items: center; gap: .45rem; }
+.version-tag { color: #e2eedc; font-weight: 650; text-decoration: underline; text-underline-offset: .14em; }
+.version-tag:hover { color: #fff; }
+.version-badge {
+  padding: .05rem .38rem;
+  border: 1px solid #847047;
+  border-radius: .3rem;
+  background: #312a1b;
+  color: #ffe392;
+  font-size: .72rem;
+  font-weight: 650;
+}
+.version-date { color: #96aa8f; font-size: .78rem; font-variant-numeric: tabular-nums; }
+.version-total { color: #cff3b7; font-weight: 700; font-variant-numeric: tabular-nums; }
+.version-apks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-top: .38rem;
+}
+.version-apk {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .22rem .5rem;
+  border: 1px solid #30422b;
+  border-radius: .38rem;
+  background: #1b2819;
+  color: #d6e4d0;
+  font-size: .78rem;
+  font-weight: 600;
+}
+.version-apk:hover { background: #263823; color: #fff; border-color: #4b6842; }
 .resources { display: flex; gap: .35rem 1rem; flex-wrap: wrap; margin-top: auto; padding-top: .65rem; }
 .resources a { color: #cddbc8; text-decoration: underline; text-underline-offset: .16em; font-size: .9rem; line-height: 1.5; padding-block: .32rem; }
 .resources a:hover { color: #fff; }
