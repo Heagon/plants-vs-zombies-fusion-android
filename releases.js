@@ -1,15 +1,19 @@
 const editionPatterns = {
+  "cn-en-vi": /-CN-EN-VI(?:-|\.)/i,
+  "en-vi-zh": /-EN-VI-ZH(?:-|\.)/i,
+  "en-vi": /-EN-VI(?:-|\.)/i,
   vi: /-(?:Vietnamese|VI)(?:-|\.)/i,
   en: /-(?:English|EN)(?:-|\.)/i,
-  "zh-Hans": /-(?:Chinese(?:-Raw)?|CN(?:-Raw)?)(?:-|\.)/i,
-  "en-vi": /-EN-VI(?:-|\.)/i
+  "zh-Hans": /-(?:Chinese(?:-Raw)?|CN(?:-Raw)?)(?:-|\.)/i
 };
 
 const editionLabels = {
+  "cn-en-vi": "CN · EN · VI",
+  "en-vi-zh": "EN · VI · ZH",
+  "en-vi": "EN–VI",
   vi: "Tiếng Việt",
   en: "English",
-  "zh-Hans": "简体中文",
-  "en-vi": "EN–VI"
+  "zh-Hans": "简体中文"
 };
 
 function parseTag(tag) {
@@ -38,6 +42,8 @@ function compareVersions(left, right) {
 }
 
 function getEditionLabel(filename) {
+  if (editionPatterns["cn-en-vi"].test(filename)) return editionLabels["cn-en-vi"];
+  if (editionPatterns["en-vi-zh"].test(filename)) return editionLabels["en-vi-zh"];
   if (editionPatterns["en-vi"].test(filename)) return editionLabels["en-vi"];
   if (editionPatterns.vi.test(filename)) return editionLabels.vi;
   if (editionPatterns.en.test(filename)) return editionLabels.en;
@@ -123,7 +129,7 @@ function writeCache(key, releases) {
 }
 
 async function fetchReleases(repository, force = false) {
-  const key = "pvz-releases-v2:" + repository;
+  const key = "pvz-releases-v3:" + repository;
   const cached = readCache(key);
   if (!force && cached && Date.now() - cached.savedAt < CACHE_TTL_MS) {
     return { releases: cached.releases, rateLimited: false };
@@ -379,11 +385,13 @@ async function refreshCard(card, labels, formatter, force, onOpenStats) {
 
   const downloads = card.querySelector(".downloads");
   const stable = downloads.querySelector(".stable");
-  const editions = [...stable.querySelectorAll(".apk")].map((link) => link.lang || "en-vi");
   for (const channel of ["stable", "preview"]) {
+    const current = downloads.querySelector("." + channel);
+    const templateSection = current || stable;
+    if (!templateSection) continue;
+    const editions = [...templateSection.querySelectorAll(".apk")].map((link) => link.dataset.edition || link.lang || "en-vi");
     const release = selectRelease(releases, channel, editions, repositoryUrl);
     if (!release) continue;
-    const current = downloads.querySelector("." + channel);
     const currentTag = current && parseTag(current.querySelector(".version").href.split("/").at(-1));
     if (currentTag && compareVersions(release.tag, currentTag) < 0) continue;
 
@@ -400,7 +408,7 @@ async function refreshCard(card, labels, formatter, force, onOpenStats) {
     version.textContent = "v" + release.tag.version + " · " + release.tag.build;
     setReleaseCount(section, release.totalDownloads, formatter, labels);
     for (const link of section.querySelectorAll(".apk")) {
-      const asset = release.assets.get(link.lang || "en-vi");
+      const asset = release.assets.get(link.dataset.edition || link.lang || "en-vi");
       if (!asset) continue;
       link.href = asset.url;
       setApkCount(link, asset.downloads, formatter, labels);
