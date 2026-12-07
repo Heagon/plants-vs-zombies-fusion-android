@@ -9,8 +9,8 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/Stable-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="Latest Stable v4.0.5.2-B.0.1"></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.8"><img src="https://img.shields.io/badge/Preview-v4.1--B.0.8_All--in--One-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.1-B.0.8"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7"><img src="https://img.shields.io/badge/Stable-v4.0.5.2--B.0.7_All--in--One-238636?style=flat-square&logo=android&logoColor=white" alt="Latest Stable v4.0.5.2-B.0.7"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9"><img src="https://img.shields.io/badge/Preview-v4.1--B.0.9_All--in--One-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.1-B.0.9"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Build_History-CHANGELOG-0969da?style=flat-square" alt="Build History CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="Update guide"></a>
@@ -53,29 +53,32 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
 ---
 
 <a id="stable-downloads"></a>
-### 🟢 v4.0.5.2 (`B.0.1`) — Latest Stable *(Recommended)*
-Full release notes & SHA-256 checksums: **[GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · Build history &amp; rollback archive: **[`CHANGELOG.md`](CHANGELOG.md)**
+### 🟢 v4.0.5.2 (`B.0.7`) — Latest Stable All-in-One `CN · EN · VI` *(Recommended)*
+Full release notes & SHA-256 checksums: **[GitHub Release `v4.0.5.2-B.0.7`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7)** · Split APKs (`B.0.1`) &amp; build history: **[`CHANGELOG.md`](CHANGELOG.md)**
 
-| Edition | Size | Summary | Direct Download |
+> [!NOTE]
+> **v4.0.5.2 `B.0.7` All-in-One (`CN · EN · VI`):** One single **`590.77 MiB` (`619.5 MB`)** APK combines **简体中文 (untouched Raw)**, **English (`B.0.3`, 0 leftover Chinese units)**, and **Tiếng Việt (`B.0.5`, +68 metadata strings, 8 redrawn UI textures, all 26 `CustomIZ` card titles localized in VI & EN)**. Switch languages anytime inside **Settings -> Active Language** via the 2-step Confirm / Cancel popup without losing your save.
+
+| Package | Size | Summary | Direct Download |
 | :--- | :---: | :--- | :---: |
-| **`[EN]` English** | `599.7 MB` | Complete English localization (720 plants, 235 zombies, 47 mechanics, 48 UI textures, mobile uGUI layout verified) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download English APK"></a> |
-| **`[VI]` Bản Việt Hóa** | `599.6 MB` | Complete Vietnamese localization (100% accented `LiberationSans` font, full Almanac & 48 localized UI textures) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Vietnamese APK"></a> |
-| **`[CN]` 中文原版 (Raw)** | `591.1 MB` | Untouched original Chinese build by **蓝飘飘fly**, re-signed with the unified keystore for seamless switching | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download Chinese Raw APK"></a> |
+| **`PvZ-Fusion-4.0.5.2-CN-EN-VI-B.0.7.apk`** | `590.77 MiB` (`619.5 MB`) | Unified All-in-One **CN · EN · VI** v4.0.5.2 Stable APK (720 plants, 235 zombies, 47 mechanics, 55 VI / 48 EN UI textures, 26 `CustomIZ` card labels, 0 leftover CJK units) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.7/PvZ-Fusion-4.0.5.2-CN-EN-VI-B.0.7.apk"><img src="assets/btn-dl-en-stable.svg" height="30" alt="Download v4.0.5.2 All-in-One APK"></a> |
+
+- **SHA-256:** `9e6827d778f1d294975c011802f2360b9788315308e9c1e365d1a063e25ee8b9` (`619,471,866` B) · **Signing Cert:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 
 ---
 
 <a id="preview-downloads"></a>
-### 🟡 v4.1 Preview (`B.0.8`) — All-in-One `CN · EN · VI` (Odyssey: Evolved AutoChess)
-Full release notes & SHA-256 checksums: **[GitHub Release `v4.1-half-translate-B.0.8`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.8)** · Build history &amp; previous builds: **[`CHANGELOG.md`](CHANGELOG.md)**
+### 🟡 v4.1 Preview (`B.0.9`) — All-in-One `CN · EN · VI` (Odyssey: Evolved AutoChess)
+Full release notes & SHA-256 checksums: **[GitHub Release `v4.1-half-translate-B.0.9`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9)** · Build history &amp; previous builds: **[`CHANGELOG.md`](CHANGELOG.md)**
 
 > [!NOTE]
-> **v4.1 `B.0.8` All-in-One (`CN · EN · VI`):** One single **`619.09 MiB` (`649.2 MB`)** APK includes **简体中文**, **English**, and **Tiếng Việt** (`742` plants, `238` zombies, `48` mechanics, `48/48` UI textures, Android 13 / Nubia `TalentNode` crash fix). Open **Settings** in-game and tap the top-bar language button to switch languages via the **2-step Confirm / Cancel popup** (zero floating pills).
+> **v4.1 `B.0.9` All-in-One (`CN · EN · VI`):** One single **`619.21 MiB` (`649.3 MB`)** APK includes **简体中文 (untouched Raw)**, **English (`B.0.4`, 0 leftover Chinese units)**, and **Tiếng Việt (`B.0.4`, 742 plants, 238 zombies, 48 mechanics, 55 UI textures, Android 13 `TalentNode` crash fix, all 26 `CustomIZ` card titles localized in VI & EN)**. Open **Settings** in-game and tap the top-bar language button to switch languages via the **2-step Confirm / Cancel popup** (zero floating pills).
 
 | Package | Size | Summary | Direct Download |
 | :--- | :---: | :--- | :---: |
-| **`PvZ-Fusion-4.1-CN-EN-VI-B.0.8.apk`** | `619.09 MiB` (`649.2 MB`) | Unified All-in-One **CN · EN · VI** v4.1 Preview APK (Settings 2-step language switch, streaming delta engine, Android 13 crash fix) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.8/PvZ-Fusion-4.1-CN-EN-VI-B.0.8.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download v4.1 All-in-One APK"></a> |
+| **`PvZ-Fusion-4.1-CN-EN-VI-B.0.9.apk`** | `619.21 MiB` (`649.3 MB`) | Unified All-in-One **CN · EN · VI** v4.1 Preview APK (Settings 2-step language switch, streaming delta engine, Android 13 crash fix, 26 `CustomIZ` card titles & 0 leftover units) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.9/PvZ-Fusion-4.1-CN-EN-VI-B.0.9.apk"><img src="assets/btn-dl-en-preview.svg" height="30" alt="Download v4.1 All-in-One APK"></a> |
 
-- **SHA-256:** `ec6537eaf86912ae665871e1d9597dcdd3c7b991962df3a99e2f6feb7faae1f3` (`649,164,524` B) · **Signing Cert:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
+- **SHA-256:** `8a2d8382a0f2531bd5ca62ffaebe5404474c28a966eb6d2cf0450d5b62288460` (`649,287,409` B) · **Signing Cert:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 <a id="install"></a>

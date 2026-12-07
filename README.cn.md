@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/%E6%AD%A3%E5%BC%8F%E7%A8%B3%E5%AE%9A%E7%89%88-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="稳定版 v4.0.5.2-B.0.1"></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.8"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E9%A2%84%E8%A7%88%E7%89%88-v4.1--B.0.8_%E4%B8%89%E8%AF%AD%E5%90%88%E4%B8%80-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.1-B.0.8"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7"><img src="https://img.shields.io/badge/%E6%AD%A3%E5%BC%8F%E7%A8%B3%E5%AE%9A%E7%89%88-v4.0.5.2--B.0.7_%E4%B8%89%E8%AF%AD%E5%90%88%E4%B8%80-238636?style=flat-square&logo=android&logoColor=white" alt="稳定版 v4.0.5.2-B.0.7"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E9%A2%84%E8%A7%88%E7%89%88-v4.1--B.0.9_%E4%B8%89%E8%AF%AD%E5%90%88%E4%B8%80-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.1-B.0.9"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA%E5%8E%86%E5%8F%B2-CHANGELOG-0969da?style=flat-square" alt="构建历史 CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
@@ -49,29 +49,32 @@
 ---
 
 <a id="stable-downloads"></a>
-### 🟢 v4.0.5.2 (`B.0.1`) — 正式稳定版 *(全员推荐)*
-完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · 构建历史与回退存档：**[`CHANGELOG.md`](CHANGELOG.md)**
+### 🟢 v4.0.5.2 (`B.0.7`) — 正式稳定版 · 三语合一 `CN · EN · VI` *(全员推荐)*
+完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.0.5.2-B.0.7`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7)** · 旧版独立安装包 (`B.0.1`) 与构建历史：**[`CHANGELOG.md`](CHANGELOG.md)**
 
-| 语言版本 | 文件大小 | 版本说明 | 直接下载 |
+> [!NOTE]
+> **v4.0.5.2 `B.0.7` 三语合一单包：** 仅 **`590.77 MiB` (`619.5 MB`)** 整合完整保留的 **简体中文原版 (`B.0.1`)**、**English (`B.0.3` 译全所有单位字符)** 与 **Tiếng Việt (`B.0.5` 补全 68 条元数据/8 张越化贴图/修复漏译英文句)**，并同步翻译全部 **26 个 CustomIZ 关卡卡名**。在游戏 **设置 -> 当前语言** 内通过两步确认弹窗无损切换语言。
+
+| 安装包 | 文件大小 | 版本说明 | 直接下载 |
 | :--- | :---: | :--- | :---: |
-| **`[CN]` 中文原版 (Raw)** | `591.1 MB` | 完整保留原作者 **蓝飘飘fly** 的原版代码、贴图与平衡性数值，采用统一签名打包，支持与越/英版本自由互切不丢档 | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版 4.0.5.2 APK"></a> |
-| **`[VI]` Bản Việt Hóa (越化版)** | `599.6 MB` | 100% 完整越南语本地化（720 植物 / 235 僵尸 / 47 机制图鉴、48 张越化界面贴图、内置 `LiberationSans` 音调字体） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载越化版 4.0.5.2 APK"></a> |
-| **`[EN]` English (英文版)** | `599.7 MB` | 100% 完整英文本地化（涵盖全部图鉴、关卡词条与 48 张英文界面贴图，针对手机端 uGUI 深度排版优化） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载英文版 4.0.5.2 APK"></a> |
+| **`PvZ-Fusion-4.0.5.2-CN-EN-VI-B.0.7.apk`** | `590.77 MiB` (`619.5 MB`) | v4.0.5.2 正式稳定三语合一版（720 植物 / 235 僵尸 / 47 机制、55 张越化与 48 张英文贴图、26 张 `CustomIZ` 卡名本地化、无残留单位字） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.7/PvZ-Fusion-4.0.5.2-CN-EN-VI-B.0.7.apk"><img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载三语合一 4.0.5.2 APK"></a> |
+
+- **SHA-256:** `9e6827d778f1d294975c011802f2360b9788315308e9c1e365d1a063e25ee8b9` (`619,471,866` B) · **证书:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 
 ---
 
 <a id="preview-downloads"></a>
-### 🟡 v4.1 Preview (`B.0.8`) — 三语合一 `CN · EN · VI` 尝鲜版
-完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.1-half-translate-B.0.8`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.8)** · 构建历史与旧版：**[`CHANGELOG.md`](CHANGELOG.md)**
+### 🟡 v4.1 Preview (`B.0.9`) — 三语合一 `CN · EN · VI` 尝鲜版
+完整更新日志与 SHA-256 校验码：**[查看 GitHub Release `v4.1-half-translate-B.0.9`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9)** · 构建历史与旧版：**[`CHANGELOG.md`](CHANGELOG.md)**
 
 > [!NOTE]
-> **v4.1 `B.0.8` 三语合一单包：** 仅 **`619.09 MiB` (`649.2 MB`)** 即可在 **简体中文原版**、**English** 与 **Tiếng Việt（100% 本地化）** 之间自由切换，含 Android 13 / Nubia `TalentNode` 崩溃修复。进入游戏 **设置 (Settings)** 点击顶部当前语言按钮，通过 **选择语言 -> 确认 / 取消** 两步弹窗无损重启切换（已移除悬浮球）。
+> **v4.1 `B.0.9` 三语合一单包：** 仅 **`619.21 MiB` (`649.3 MB`)** 即可在 **简体中文原版 (`B.0.3`)**、**English (`B.0.4` 已补全 19 个中文单位)** 与 **Tiếng Việt (`B.0.4` 100% 本地化 + 8 张新重绘贴图)** 之间自由切换，同步完成 **26 个 CustomIZ 卡名** 越/英本地化并包含 Android 13 / Nubia `TalentNode` 崩溃修复。进入游戏 **设置 (Settings)** 点击顶部当前语言按钮，通过 **选择语言 -> 确认 / 取消** 两步弹窗无损重启切换。
 
 | 安装包 | 文件大小 | 版本说明 | 直接下载 |
 | :--- | :---: | :--- | :---: |
-| **`PvZ-Fusion-4.1-CN-EN-VI-B.0.8.apk`** | `619.09 MiB` (`649.2 MB`) | v4.1 三语合一版（设置内两步切语弹窗、流式 UnityFS 补丁引擎、修复 Android 13 崩溃） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.8/PvZ-Fusion-4.1-CN-EN-VI-B.0.8.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载三语合一 4.1 APK"></a> |
+| **`PvZ-Fusion-4.1-CN-EN-VI-B.0.9.apk`** | `619.21 MiB` (`649.3 MB`) | v4.1 三语合一尝鲜版（设置内两步切语弹窗、流式 UnityFS 补丁引擎、修复 Android 13 崩溃、26 个 CustomIZ 卡名与单位全译） | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.9/PvZ-Fusion-4.1-CN-EN-VI-B.0.9.apk"><img src="assets/btn-dl-cn-preview.svg" height="30" alt="下载三语合一 4.1 APK"></a> |
 
-- **SHA-256:** `ec6537eaf86912ae665871e1d9597dcdd3c7b991962df3a99e2f6feb7faae1f3` (`649,164,524` B) · **证书:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
+- **SHA-256:** `8a2d8382a0f2531bd5ca62ffaebe5404474c28a966eb6d2cf0450d5b62288460` (`649,287,409` B) · **证书:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 <a id="install"></a>

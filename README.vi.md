@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1"><img src="https://img.shields.io/badge/B%E1%BA%A3n_%E1%BB%94n_%C4%90%E1%BB%8Bnh-v4.0.5.2--B.0.1-238636?style=flat-square&logo=android&logoColor=white" alt="Bản ổn định v4.0.5.2-B.0.1"></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.8"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.1--B.0.8_All--in--One_(Vi%E1%BB%87t_H%C3%B3a_100%25)-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.1-B.0.8 All-in-One"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7"><img src="https://img.shields.io/badge/B%E1%BA%A3n_%E1%BB%94n_%C4%90%E1%BB%8Bnh-v4.0.5.2--B.0.7_All--in--One-238636?style=flat-square&logo=android&logoColor=white" alt="Bản ổn định v4.0.5.2-B.0.7"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.1--B.0.9_All--in--One_(Vi%E1%BB%87t_H%C3%B3a_100%25)-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.1-B.0.9 All-in-One"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/L%E1%BB%8Bch_S%E1%BB%AD_Build-CHANGELOG-0969da?style=flat-square" alt="Lịch sử bản build CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Huong_dan_cap_nhat-APK-2ea043?style=flat-square" alt="Hướng dẫn cập nhật"></a>
@@ -49,29 +49,32 @@
 ---
 
 <a id="stable-downloads"></a>
-### 🟢 v4.0.5.2 (`B.0.1`) — Bản Chính Thức Ổn Định *(Khuyên dùng)*
-Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.0.5.2-B.0.1`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.1)** · Lịch sử bản build &amp; tải bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
+### 🟢 v4.0.5.2 (`B.0.7`) — Bản Chính Thức All-in-One `CN · EN · VI` *(Khuyên dùng)*
+Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.0.5.2-B.0.7`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7)** · Bản tách lẻ cũ (`B.0.1`) &amp; lịch sử build: **[`CHANGELOG.md`](CHANGELOG.md)**
 
-| Phiên bản ngôn ngữ | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
+> [!NOTE]
+> **Gói All-in-One `B.0.7` (`CN · EN · VI`):** Chỉ **1 tệp APK `590.77 MiB` (`619.5 MB`)** tích hợp **Tiếng Việt (`B.0.5`)** (bổ sung +68 chuỗi Bút Thần/lưu/Trình biên tập nhạc, sửa sạch 5 câu EN & chữ `制作` sót trong CustomIZ, vẽ mới 8 ảnh giao diện nét cao), **English (`B.0.3`)** (dịch sạch 19 đơn vị tiếng Trung), **26/26 nhãn thẻ màn `CustomIZ`**, và **简体中文 gốc (`B.0.1`)**. Đổi ngôn ngữ 2 bước ngay trong **Cài Đặt -> Ngôn ngữ**, giữ nguyên save `playerData.json`.
+
+| Tệp APK | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
 | :--- | :---: | :--- | :---: |
-| **`[VI]` Bản Việt Hóa** | `599.6 MB` | Việt hóa hoàn chỉnh 100% (720 cây, 235 zombie, 47 cơ chế, 48 ảnh giao diện Việt hóa, font tiếng Việt có dấu sắc nét) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Vietnamese-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Bản Việt Hóa 4.0.5.2"></a> |
-| **`[EN]` English** | `599.7 MB` | Bản Tiếng Anh hoàn chỉnh (dịch trọn vẹn Sổ Tay & giao diện, đã căn chỉnh khung chữ chuẩn cho màn hình điện thoại) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-English-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Tiếng Anh 4.0.5.2"></a> |
-| **`[CN]` 中文原版 (Trung Gốc)** | `591.1 MB` | Bản tiếng Trung gốc nguyên bản của tác giả **蓝飘飘fly**, đóng gói cùng chữ ký để chuyển đổi qua lại không mất save | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.1/PvZ-Fusion-4.0.5.2-Chinese-Raw-B.0.1.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK Trung Gốc 4.0.5.2"></a> |
+| **`PvZ-Fusion-4.0.5.2-CN-EN-VI-B.0.7.apk`** | `590.77 MiB` (`619.5 MB`) | APK gộp 3 ngôn ngữ **VI · EN · CN** v4.0.5.2 Chính Thức (720 cây, 235 zombie, 47 cơ chế, 55 ảnh VI / 48 ảnh EN, 26 thẻ `CustomIZ`, 0 sót đơn vị tiếng Trung) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.0.5.2-B.0.7/PvZ-Fusion-4.0.5.2-CN-EN-VI-B.0.7.apk"><img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK All-in-One 4.0.5.2"></a> |
+
+- **SHA-256:** `9e6827d778f1d294975c011802f2360b9788315308e9c1e365d1a063e25ee8b9` (`619,471,866` B) · **Cert:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 
 ---
 
 <a id="preview-downloads"></a>
-### 🟡 v4.1 Preview (`B.0.8`) — Gói All-in-One `CN · EN · VI` *(Việt Hóa 100%)*
-Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.1-half-translate-B.0.8`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.8)** · Lịch sử bản build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
+### 🟡 v4.1 Preview (`B.0.9`) — Gói All-in-One `CN · EN · VI` *(Việt Hóa 100%)*
+Chi tiết cập nhật & mã kiểm tra SHA-256: **[Trang Release `v4.1-half-translate-B.0.9`](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9)** · Lịch sử bản build &amp; bản cũ: **[`CHANGELOG.md`](CHANGELOG.md)**
 
 > [!NOTE]
-> **Gói All-in-One `B.0.8` (`CN · EN · VI`):** Chỉ **1 tệp APK `619.09 MiB` (`649.2 MB`)** tích hợp cả **Tiếng Việt 100%** (trọn 742 cây / 238 zombie / 48 cơ chế / AutoChess / Tycoon / Bút Thần, vá crash Android 13), **English** và **简体中文**. Vào **Cài Đặt (Settings)** ngay trong game và bấm nút ngôn ngữ ở thanh trên cùng để đổi qua **popup 2 bước (Chọn -> Xác nhận / Hủy)**, không có nút nổi vướng màn hình.
+> **Gói All-in-One `B.0.9` (`CN · EN · VI`):** Chỉ **1 tệp APK `619.21 MiB` (`649.3 MB`)** tích hợp cả **Tiếng Việt (`B.0.4`)** (trọn 742 cây / 238 zombie / 48 cơ chế / AutoChess / Tycoon / Bút Thần, 55 ảnh UI, vá crash Android 13), **English (`B.0.4`)** (hết sạch đơn vị tiếng Trung & 26 nhãn thẻ `CustomIZ`), và **简体中文 gốc (`B.0.3`)**. Vào **Cài Đặt (Settings)** ngay trong game và bấm nút ngôn ngữ ở thanh trên cùng để đổi qua **popup 2 bước (Chọn -> Xác nhận / Hủy)**.
 
 | Tệp APK | Dung lượng | Tóm tắt nội dung | Tải trực tiếp |
 | :--- | :---: | :--- | :---: |
-| **`PvZ-Fusion-4.1-CN-EN-VI-B.0.8.apk`** | `619.09 MiB` (`649.2 MB`) | APK gộp 3 ngôn ngữ **VI · EN · CN** v4.1 (đổi ngôn ngữ 2 bước trong Settings, giữ nguyên save `playerData.json`, vá crash Android 13) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.8/PvZ-Fusion-4.1-CN-EN-VI-B.0.8.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK All-in-One 4.1"></a> |
+| **`PvZ-Fusion-4.1-CN-EN-VI-B.0.9.apk`** | `619.21 MiB` (`649.3 MB`) | APK gộp 3 ngôn ngữ **VI · EN · CN** v4.1 Preview (đổi ngôn ngữ 2 bước trong Settings, giữ nguyên save, vá crash Android 13, dịch nốt 26 thẻ `CustomIZ` & 19 đơn vị) | <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/download/v4.1-half-translate-B.0.9/PvZ-Fusion-4.1-CN-EN-VI-B.0.9.apk"><img src="assets/btn-dl-vi-preview.svg" height="30" alt="Tải APK All-in-One 4.1"></a> |
 
-- **SHA-256:** `ec6537eaf86912ae665871e1d9597dcdd3c7b991962df3a99e2f6feb7faae1f3` (`649,164,524` B) · **Cert:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
+- **SHA-256:** `8a2d8382a0f2531bd5ca62ffaebe5404474c28a966eb6d2cf0450d5b62288460` (`649,287,409` B) · **Cert:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 <a id="install"></a>
