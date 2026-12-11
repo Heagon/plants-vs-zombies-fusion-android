@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7"><img src="https://img.shields.io/badge/B%E1%BA%A3n_%E1%BB%94n_%C4%90%E1%BB%8Bnh-v4.0.5.2--B.0.7_All--in--One-238636?style=flat-square&logo=android&logoColor=white" alt="Bản ổn định v4.0.5.2-B.0.7"></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.1--B.0.9_All--in--One_(Vi%E1%BB%87t_H%C3%B3a_100%25)-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.1-B.0.9 All-in-One"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.2-B.0.1"><img src="https://img.shields.io/badge/B%E1%BA%A3n_M%E1%BB%9Bi-v4.2--B.0.1_All--in--One-b87d04?style=flat-square&logo=android&logoColor=white" alt="Bản 4.2 B.0.1 All-in-One"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/L%E1%BB%8Bch_S%E1%BB%AD_Build-CHANGELOG-0969da?style=flat-square" alt="Lịch sử bản build CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Huong_dan_cap_nhat-APK-2ea043?style=flat-square" alt="Hướng dẫn cập nhật"></a>
@@ -36,6 +36,10 @@
 
 <a id="downloads"></a>
 ## 📥 Tải Về Bộ Cài APK
+
+### PvZ Fusion 4.2 Preview (B.0.1)
+
+Một APK có Tiếng Việt, English và 简体中文. Từ màn hình chính Fusion, vào **Cài đặt**, bấm nút ngôn ngữ ở thanh trên và xác nhận để game khởi động lại. [Tải APK và xem ghi chú phát hành](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.2-B.0.1)
 
 **Trước khi cập nhật hoặc đổi bản:** Sao lưu tiến trình. Nếu APK tương thích, có cùng mã gói và chữ ký, hãy chọn Cập nhật để cài đè và giữ ứng dụng đang cài. Xem [hướng dẫn cài đặt](docs/INSTALL.md#vi-bản-việt-hóa) để sao lưu và xử lý lỗi chữ ký.
 

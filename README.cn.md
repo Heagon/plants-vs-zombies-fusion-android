@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7"><img src="https://img.shields.io/badge/%E6%AD%A3%E5%BC%8F%E7%A8%B3%E5%AE%9A%E7%89%88-v4.0.5.2--B.0.7_%E4%B8%89%E8%AF%AD%E5%90%88%E4%B8%80-238636?style=flat-square&logo=android&logoColor=white" alt="稳定版 v4.0.5.2-B.0.7"></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E9%A2%84%E8%A7%88%E7%89%88-v4.1--B.0.9_%E4%B8%89%E8%AF%AD%E5%90%88%E4%B8%80-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.1-B.0.9"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.2-B.0.1"><img src="https://img.shields.io/badge/%E5%B0%9D%E9%B2%9C%E7%89%88-v4.2--B.0.1_All--in--One-b87d04?style=flat-square&logo=android&logoColor=white" alt="尝鲜版 v4.2 B.0.1"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA%E5%8E%86%E5%8F%B2-CHANGELOG-0969da?style=flat-square" alt="构建历史 CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="APK update guide"></a>
@@ -36,6 +36,10 @@
 
 <a id="downloads"></a>
 ## 📥 APK 下载专区
+
+### 融合版 4.2 预览版（B.0.1）
+
+同一个 APK 内含简体中文、英语和越南语。在融合版主菜单打开 **设置**，点击顶部的语言按钮，选择语言并确认重启。[下载与发布说明](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.2-B.0.1)
 
 **更新或切换版本前：** 请先备份存档。安装包兼容且包名、签名一致时，请选择**更新**以覆盖安装，并保留已安装的应用。备份与签名冲突处理见[安装指南](docs/INSTALL.md#cn-简体中文)。
 

@@ -10,7 +10,7 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
 
 <p align="center">
   <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.0.5.2-B.0.7"><img src="https://img.shields.io/badge/Stable-v4.0.5.2--B.0.7_All--in--One-238636?style=flat-square&logo=android&logoColor=white" alt="Latest Stable v4.0.5.2-B.0.7"></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.1-half-translate-B.0.9"><img src="https://img.shields.io/badge/Preview-v4.1--B.0.9_All--in--One-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.1-B.0.9"></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.2-B.0.1"><img src="https://img.shields.io/badge/Preview-v4.2--B.0.1_All--in--One-b87d04?style=flat-square&logo=android&logoColor=white" alt="Preview v4.2 B.0.1"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Build_History-CHANGELOG-0969da?style=flat-square" alt="Build History CHANGELOG"></a>
   <a href="docs/INSTALL.md"><img src="https://img.shields.io/badge/Android-8.0%2B_(arm64)-1f6feb?style=flat-square" alt="Android 8.0+ arm64"></a>
 <a href="docs/UPDATE.md"><img src="https://img.shields.io/badge/Update_guide-APK-2ea043?style=flat-square" alt="Update guide"></a>
@@ -40,6 +40,10 @@ Unofficial Plants vs. Zombies: Fusion Android APK downloads in English and Vietn
 
 <a id="downloads"></a>
 ## 📥 APK Downloads
+
+### PvZ Fusion 4.2 Preview (B.0.1)
+
+One APK includes English, Vietnamese and Simplified Chinese. To switch, open **Settings** from the main Fusion menu, tap the language button at the top and confirm the restart. [Download and release notes](https://github.com/Heagon/plants-vs-zombies-fusion-android/releases/tag/v4.2-B.0.1)
 
 **Before updating or switching editions:** Back up your save. Install over the existing app when Android offers an update for a compatible APK with the same package name and signing certificate. Keep the existing app installed. See the [installation guide](docs/INSTALL.md) for backups and signing conflicts.
 
