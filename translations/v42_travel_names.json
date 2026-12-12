@@ -1,0 +1,306 @@
+{
+  "affinities": [
+    {
+      "zh": "前院守卫",
+      "vi": "Vệ binh sân trước",
+      "en": "Front Guard"
+    },
+    {
+      "zh": "蘑菇岛",
+      "vi": "Đảo nấm",
+      "en": "Mushroom Isle"
+    },
+    {
+      "zh": "后院守卫",
+      "vi": "Vệ binh sân sau",
+      "en": "Back Guard"
+    },
+    {
+      "zh": "战术小队",
+      "vi": "Tổ chiến thuật",
+      "en": "Tactics Squad"
+    },
+    {
+      "zh": "屋顶守卫",
+      "vi": "Vệ binh mái nhà",
+      "en": "Roof Guard"
+    },
+    {
+      "zh": "冰雪之地",
+      "vi": "Xứ băng tuyết",
+      "en": "Frozen Land"
+    },
+    {
+      "zh": "寰宇",
+      "vi": "Vũ trụ",
+      "en": "Cosmos"
+    },
+    {
+      "zh": "爽快射击",
+      "vi": "Liên thanh",
+      "en": "Rapid Fire"
+    },
+    {
+      "zh": "爆破王",
+      "vi": "Vua phá nổ",
+      "en": "Blast Master"
+    },
+    {
+      "zh": "磁力科技",
+      "vi": "Công nghệ từ tính",
+      "en": "Magnet Tech"
+    },
+    {
+      "zh": "阳光财团",
+      "vi": "Tập đoàn mặt trời",
+      "en": "Sun Syndicate"
+    },
+    {
+      "zh": "泰坦之躯",
+      "vi": "Thân thể Titan",
+      "en": "Titan Body"
+    },
+    {
+      "zh": "百步穿杨",
+      "vi": "Xạ thủ",
+      "en": "Sharpshooter"
+    },
+    {
+      "zh": "前线壁垒",
+      "vi": "Lá chắn tiền tuyến",
+      "en": "Frontline Wall"
+    },
+    {
+      "zh": "极致之冰",
+      "vi": "Băng cực hạn",
+      "en": "Deep Freeze"
+    },
+    {
+      "zh": "持续伤害",
+      "vi": "Sát thương duy trì",
+      "en": "Ongoing Damage"
+    },
+    {
+      "zh": "烈焰战士",
+      "vi": "Chiến binh lửa",
+      "en": "Flame Warrior"
+    },
+    {
+      "zh": "召唤师",
+      "vi": "Triệu hồi sư",
+      "en": "Summoner"
+    }
+  ],
+  "investments": [
+    {
+      "zh": "完美开局",
+      "vi": "Khởi đầu hoàn hảo",
+      "en": "Perfect Start"
+    },
+    {
+      "zh": "气氛组",
+      "vi": "Đội cổ vũ",
+      "en": "Cheer Squad"
+    },
+    {
+      "zh": "无伤通关",
+      "vi": "Thắng không mất máu",
+      "en": "Flawless Victory"
+    },
+    {
+      "zh": "植物重组",
+      "vi": "Tái cấu trúc cây",
+      "en": "Plant Reshuffle"
+    },
+    {
+      "zh": "究极支援",
+      "vi": "Viện binh tối thượng",
+      "en": "Ultimate Backup"
+    },
+    {
+      "zh": "恢复生机",
+      "vi": "Hồi sinh lực",
+      "en": "Renewal"
+    },
+    {
+      "zh": "简单模式",
+      "vi": "Chế độ dễ",
+      "en": "Easy Mode"
+    },
+    {
+      "zh": "难度修改器",
+      "vi": "Chỉnh độ khó",
+      "en": "Difficulty Tuner"
+    },
+    {
+      "zh": "当头一棒",
+      "vi": "Đòn phủ đầu",
+      "en": "Opening Blow"
+    },
+    {
+      "zh": "榜样的力量",
+      "vi": "Nêu gương",
+      "en": "Lead by Example"
+    },
+    {
+      "zh": "基层贡献",
+      "vi": "Góp sức từ cơ sở",
+      "en": "Grassroots Support"
+    },
+    {
+      "zh": "绝对力量奖",
+      "vi": "Giải sức mạnh tuyệt đối",
+      "en": "Absolute Power Award"
+    },
+    {
+      "zh": "存款回报",
+      "vi": "Lãi tiền gửi",
+      "en": "Interest Income"
+    },
+    {
+      "zh": "免费刷新",
+      "vi": "Đổi miễn phí",
+      "en": "Free Reroll"
+    },
+    {
+      "zh": "现金为王",
+      "vi": "Tiền mặt là vua",
+      "en": "Cash Is King"
+    },
+    {
+      "zh": "降本增效",
+      "vi": "Giảm phí, tăng hiệu quả",
+      "en": "Lean Operations"
+    },
+    {
+      "zh": "精准暴击",
+      "vi": "Chí mạng chuẩn xác",
+      "en": "Precise Crit"
+    },
+    {
+      "zh": "百花齐放",
+      "vi": "Trăm hoa đua nở",
+      "en": "Full Bloom"
+    },
+    {
+      "zh": "榜样的力量II",
+      "vi": "Nêu gương II",
+      "en": "Lead by Example II"
+    },
+    {
+      "zh": "风暴骑士",
+      "vi": "Kỵ sĩ bão tố",
+      "en": "Storm Knight"
+    },
+    {
+      "zh": "绕口令",
+      "vi": "Líu lưỡi",
+      "en": "Tongue Twister"
+    },
+    {
+      "zh": "创伤小组",
+      "vi": "Đội cấp cứu",
+      "en": "Trauma Team"
+    },
+    {
+      "zh": "打通上下游",
+      "vi": "Thông suốt chuỗi cung ứng",
+      "en": "Supply Chain"
+    },
+    {
+      "zh": "人海战术",
+      "vi": "Chiến thuật biển người",
+      "en": "Strength in Numbers"
+    },
+    {
+      "zh": "固定理财",
+      "vi": "Đầu tư cố định",
+      "en": "Fixed Investment"
+    },
+    {
+      "zh": "星变",
+      "vi": "Biến động tinh tú",
+      "en": "Star Shift"
+    },
+    {
+      "zh": "沙里淘金",
+      "vi": "Đãi cát tìm vàng",
+      "en": "Gold Panning"
+    },
+    {
+      "zh": "延迟收益",
+      "vi": "Lợi tức trả chậm",
+      "en": "Deferred Returns"
+    },
+    {
+      "zh": "幸运闪避",
+      "vi": "Né đòn may mắn",
+      "en": "Lucky Dodge"
+    },
+    {
+      "zh": "攻防一体",
+      "vi": "Công thủ toàn diện",
+      "en": "Offense and Defense"
+    },
+    {
+      "zh": "野蛮成长",
+      "vi": "Tăng trưởng vượt bậc",
+      "en": "Wild Growth"
+    },
+    {
+      "zh": "鲜血阶梯",
+      "vi": "Bậc thang máu",
+      "en": "Bloody Steps"
+    },
+    {
+      "zh": "超光速提拔",
+      "vi": "Thăng cấp siêu tốc",
+      "en": "Fast Track"
+    },
+    {
+      "zh": "幸运之子",
+      "vi": "Con cưng của vận may",
+      "en": "Fortune's Favorite"
+    },
+    {
+      "zh": "积分大使飘飘",
+      "vi": "Đại sứ điểm Piao Piao",
+      "en": "Points Ambassador Piao Piao"
+    },
+    {
+      "zh": "开源节流",
+      "vi": "Tăng thu, giảm chi",
+      "en": "Earn More, Spend Less"
+    },
+    {
+      "zh": "概率事件",
+      "vi": "Trò chơi xác suất",
+      "en": "Game of Chance"
+    },
+    {
+      "zh": "被动收入",
+      "vi": "Thu nhập thụ động",
+      "en": "Passive Income"
+    },
+    {
+      "zh": "星辉模仿卡",
+      "vi": "Thẻ bắt chước ánh sao",
+      "en": "Starlight Imitater"
+    },
+    {
+      "zh": "淘宝积分",
+      "vi": "Săn điểm",
+      "en": "Point Hunt"
+    },
+    {
+      "zh": "养精蓄锐",
+      "vi": "Tích sức",
+      "en": "Reserve Strength"
+    },
+    {
+      "zh": "藏一手",
+      "vi": "Giấu bài",
+      "en": "Hidden Ace"
+    }
+  ]
+}
