@@ -128,29 +128,126 @@ function writeCache(key, releases) {
   }
 }
 
-async function fetchReleases(repository, force = false) {
-  const key = "pvz-releases-v3:" + repository;
+function getExpectedReleases(card) {
+  const downloads = card.querySelector(".downloads");
+  if (!downloads) return [];
+  const expected = [];
+  for (const channel of ["stable", "preview"]) {
+    const current = downloads.querySelector("." + channel);
+    if (!current) continue;
+    const tagName = current.querySelector(".version")?.href?.split("/").at(-1) || "";
+    const parsed = parseTag(tagName);
+    const editions = [...current.querySelectorAll(".apk")].map((link) => link.dataset.edition || link.lang || "en-vi");
+    expected.push({ channel, tagName, parsed, editions });
+  }
+  return expected;
+}
+
+function hasExpectedReleases(releases, expected, repositoryUrl) {
+  if (!Array.isArray(releases)) return false;
+  for (const item of expected) {
+    if (!item.parsed) continue;
+    const found = selectRelease(releases, item.channel, item.editions, repositoryUrl);
+    if (!found || compareVersions(found.tag, item.parsed) < 0) return false;
+  }
+  return true;
+}
+
+function mergeReleases(releases, extras) {
+  if (!extras.length) return releases;
+  const byTag = new Map();
+  for (const extra of extras) {
+    if (extra?.tag_name) byTag.set(extra.tag_name, extra);
+  }
+  const merged = [...byTag.values()];
+  for (const release of releases) {
+    if (release?.tag_name && !byTag.has(release.tag_name)) {
+      merged.push(release);
+    }
+  }
+  return merged;
+}
+
+async function fetchReleaseByTag(repository, tagName) {
+  try {
+    const response = await fetch(
+      "https://api.github.com/repos/" + repository + "/releases/tags/" + encodeURIComponent(tagName),
+      { signal: AbortSignal.timeout(7000) }
+    );
+    if (!response.ok) {
+      const rateLimited = response.status === 403 || response.status === 429;
+      return { release: null, rateLimited };
+    }
+    const release = await response.json();
+    if (!release || typeof release !== "object" || Array.isArray(release) || !release.tag_name) {
+      return { release: null, rateLimited: false };
+    }
+    return { release, rateLimited: false };
+  } catch {
+    return { release: null, rateLimited: false };
+  }
+}
+
+async function fetchReleases(repository, force = false, expected = [], repositoryUrl = "") {
+  const key = "pvz-releases-v4:" + repository;
   const cached = readCache(key);
-  if (!force && cached && Date.now() - cached.savedAt < CACHE_TTL_MS) {
+  if (!force && cached && Date.now() - cached.savedAt < CACHE_TTL_MS && hasExpectedReleases(cached.releases, expected, repositoryUrl)) {
     return { releases: cached.releases, rateLimited: false };
   }
+
+  let releases = null;
+  let rateLimited = false;
+  let shouldCache = false;
+
   try {
     const response = await fetch("https://api.github.com/repos/" + repository + "/releases?per_page=100", {
       signal: AbortSignal.timeout(7000)
     });
-    if (!response.ok) {
-      const rateLimited = response.status === 403 || response.status === 429;
-      return { releases: cached?.releases || null, rateLimited };
+    if (response.ok) {
+      const data = await response.json();
+      if (Array.isArray(data)) {
+        releases = data;
+        shouldCache = true;
+      }
+    } else {
+      rateLimited = response.status === 403 || response.status === 429;
     }
-    const releases = await response.json();
-    if (!Array.isArray(releases)) {
-      return { releases: cached?.releases || null, rateLimited: false };
-    }
-    writeCache(key, releases);
-    return { releases, rateLimited: false };
-  } catch {
-    return { releases: cached?.releases || null, rateLimited: false };
+  } catch {}
+
+  if (!releases) {
+    releases = cached?.releases || null;
   }
+
+  if (!rateLimited && Array.isArray(releases)) {
+    const missingTags = [];
+    for (const item of expected) {
+      if (!item.parsed) continue;
+      const found = selectRelease(releases, item.channel, item.editions, repositoryUrl);
+      if (!found || compareVersions(found.tag, item.parsed) < 0) {
+        if (!missingTags.includes(item.tagName)) missingTags.push(item.tagName);
+      }
+    }
+    if (missingTags.length > 0) {
+      const extras = [];
+      for (const tagName of missingTags) {
+        const tagResult = await fetchReleaseByTag(repository, tagName);
+        if (tagResult.rateLimited) {
+          rateLimited = true;
+          break;
+        }
+        if (tagResult.release) extras.push(tagResult.release);
+      }
+      if (extras.length > 0) {
+        releases = mergeReleases(releases, extras);
+        shouldCache = true;
+      }
+    }
+    if (shouldCache) {
+      writeCache(key, releases);
+    }
+  }
+
+  return { releases, rateLimited };
 }
 
 function setApkCount(link, count, formatter, labels) {
@@ -380,7 +477,8 @@ async function refreshCard(card, labels, formatter, force, onOpenStats) {
   const title = card.querySelector("h2")?.textContent?.trim() || project;
   const repository = "Heagon/plants-vs-zombies-" + project + "-android";
   const repositoryUrl = "https://github.com/" + repository;
-  const { releases, rateLimited } = await fetchReleases(repository, force);
+  const expected = getExpectedReleases(card);
+  const { releases, rateLimited } = await fetchReleases(repository, force, expected, repositoryUrl);
   if (!releases) return { game: null, rateLimited };
 
   const downloads = card.querySelector(".downloads");
