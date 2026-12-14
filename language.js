@@ -1,4 +1,4 @@
-import { refreshDownloads, setStatsFilter } from "./releases.js";
+import { refreshDownloads, setStatsFilter } from "./releases.js?v=20261215";
 
 (() => {
   const text = {
@@ -138,4 +138,13 @@ import { refreshDownloads, setStatsFilter } from "./releases.js";
   }
 
   refreshDownloads(copy, { onOpenStats: openStats });
+
+  const autoRefresh = () => {
+    if (document.visibilityState === "visible") {
+      refreshDownloads(copy, { onOpenStats: openStats });
+    }
+  };
+  document.addEventListener("visibilitychange", autoRefresh);
+  window.addEventListener("focus", autoRefresh);
+  window.setInterval(autoRefresh, 2 * 60 * 1000);
 })();

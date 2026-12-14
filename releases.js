@@ -86,7 +86,7 @@ function selectRelease(releases, channel, editions, repositoryUrl) {
   return best;
 }
 
-const CACHE_TTL_MS = 10 * 60 * 1000;
+const CACHE_TTL_MS = 60 * 1000;
 
 function readCache(key) {
   for (const storage of [localStorage, sessionStorage]) {
@@ -100,7 +100,7 @@ function readCache(key) {
   return null;
 }
 
-function writeCache(key, releases) {
+function writeCache(key, releases, etag = null) {
   const slim = releases.map((r) => ({
     tag_name: r.tag_name,
     draft: Boolean(r.draft),
@@ -118,7 +118,7 @@ function writeCache(key, releases) {
           }))
       : []
   }));
-  const payload = JSON.stringify({ savedAt: Date.now(), releases: slim });
+  const payload = JSON.stringify({ savedAt: Date.now(), etag: etag || null, releases: slim });
   try {
     localStorage.setItem(key, payload);
   } catch {
@@ -172,7 +172,7 @@ async function fetchReleaseByTag(repository, tagName) {
   try {
     const response = await fetch(
       "https://api.github.com/repos/" + repository + "/releases/tags/" + encodeURIComponent(tagName),
-      { signal: AbortSignal.timeout(7000) }
+      { cache: "no-store", signal: AbortSignal.timeout(7000) }
     );
     if (!response.ok) {
       const rateLimited = response.status === 403 || response.status === 429;
@@ -191,22 +191,35 @@ async function fetchReleaseByTag(repository, tagName) {
 async function fetchReleases(repository, force = false, expected = [], repositoryUrl = "") {
   const key = "pvz-releases-v4:" + repository;
   const cached = readCache(key);
-  if (!force && cached && Date.now() - cached.savedAt < CACHE_TTL_MS && hasExpectedReleases(cached.releases, expected, repositoryUrl)) {
+  const cacheComplete = hasExpectedReleases(cached?.releases, expected, repositoryUrl);
+  if (!force && cached && Date.now() - cached.savedAt < CACHE_TTL_MS && cacheComplete) {
     return { releases: cached.releases, rateLimited: false };
   }
 
   let releases = null;
+  let etag = null;
   let rateLimited = false;
   let shouldCache = false;
 
   try {
+    const headers = {};
+    if (!force && cached?.etag && cacheComplete) {
+      headers["If-None-Match"] = cached.etag;
+    }
     const response = await fetch("https://api.github.com/repos/" + repository + "/releases?per_page=100", {
+      cache: "no-store",
+      headers,
       signal: AbortSignal.timeout(7000)
     });
-    if (response.ok) {
+    if (response.status === 304 && cached?.releases) {
+      releases = cached.releases;
+      etag = cached.etag || null;
+      shouldCache = true;
+    } else if (response.ok) {
       const data = await response.json();
       if (Array.isArray(data)) {
         releases = data;
+        etag = response.headers?.get("ETag") || null;
         shouldCache = true;
       }
     } else {
@@ -239,11 +252,12 @@ async function fetchReleases(repository, force = false, expected = [], repositor
       }
       if (extras.length > 0) {
         releases = mergeReleases(releases, extras);
+        etag = null;
         shouldCache = true;
       }
     }
     if (shouldCache) {
-      writeCache(key, releases);
+      writeCache(key, releases, etag);
     }
   }
 
@@ -545,7 +559,9 @@ async function refreshCard(card, labels, formatter, force, onOpenStats) {
   };
 }
 
-export async function refreshDownloads(labels, { force = false, initialFilter = null, onOpenStats = null } = {}) {
+let activeRefresh = null;
+
+async function runRefreshDownloads(labels, { force = false, initialFilter = null, onOpenStats = null } = {}) {
   const locale = labels.html === "zh-Hans" ? "zh-CN" : labels.html || "vi";
   const formatter = new Intl.NumberFormat(locale);
   const dateFormatter = new Intl.DateTimeFormat(locale, { year: "numeric", month: "2-digit", day: "2-digit" });
@@ -588,4 +604,17 @@ export async function refreshDownloads(labels, { force = false, initialFilter = 
   }
 
   renderStatsView();
+}
+
+export async function refreshDownloads(labels, options = {}) {
+  const force = Boolean(options?.force);
+  if (activeRefresh) {
+    if (!force) return activeRefresh;
+    await activeRefresh.catch(() => {});
+  }
+  const run = runRefreshDownloads(labels, options).finally(() => {
+    if (activeRefresh === run) activeRefresh = null;
+  });
+  activeRefresh = run;
+  return run;
 }
